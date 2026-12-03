@@ -2,6 +2,13 @@
 
 Historial de versiones del addon WildTrace para World of Warcraft 3.3.5a.
 
+## 0.14.3 — Catálogo de los cuatro continentes
+
+- La lista y la ficha de criaturas consultan `Data/Portraits.lua` para localizar por ID el retrato de cada criatura en las subcarpetas de continente y zona de `Textures/Portraits/`.
+- Se amplía el registro a los cuatro continentes. Kalimdor queda con 165 criaturas en 18 zonas, Terrallende suma 21 en 7 zonas y Rasganorte suma 27 en 8 zonas. Se cargan sus retratos y los puntos de mapa del catálogo.
+- Se incorporan las descripciones de bestiario a las fichas de los cuatro continentes, con las condiciones especiales de domesticación en un párrafo aparte cuando corresponde.
+- Se baja el sello de cera «Cazada» para dejar espacio debajo de las descripciones largas.
+
 ## 0.14.2 — Reorganización y validación
 
 - Se reorganiza el código Lua en las carpetas `Core/`, `UI/` y `Data/`, y las texturas en `Brand/`, `Journal/`, `Map/`, `ModelViewer/` y `Portraits/`.

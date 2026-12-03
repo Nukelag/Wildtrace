@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un astuto bandido de la Hermandad Defias que frecuenta los campamentos próximos al Lago de Cristal y al Embarcadero de Jerod. Acecha a los viajeros desde cabañas y senderos apartados.",
+            notes = "Thuros Dedos Ligeros es un bandido de la Hermandad Defias que frecuenta los campamentos del Lago de Cristal y del Embarcadero de Jerod. Busca a sus víctimas desde cabañas y pasos apartados. En esos tramos de Elwynn, quien se aparta del camino principal puede quedar al alcance de su emboscada.",
             locations = {
                 {28.4,59.6},{29.2,59.2},{29.4,58.4},{29.4,59.6},{29.6,57.2},
                 {29.6,58.4},{29.8,59.2},{29.8,60.6},{30.0,59.6},{30.6,58.0},
@@ -53,7 +53,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Kóbold",
             tameable = false,
-            notes = "Un corpulento capataz kóbold que dirige a sus subordinados en las profundidades de la Mina Abisal. Vigila las galerías y protege las vetas minerales de cualquier intruso.",
+            notes = "Narg dirige a los kóbolds que trabajan en las profundidades de la Mina Abisal. El corpulento capataz recorre las galerías y mantiene a sus subordinados cerca de las vetas que explotan. Si algún intruso llega hasta sus dominios, se enfrenta a él para defender la mina.",
             locations = {
                 {40.8,77.4},{41.0,77.8},{41.2,78.8},{41.4,79.6},
             },
@@ -68,7 +68,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humana",
             tameable = false,
-            notes = "Una peligrosa espía de la Hermandad Defias especializada en ataques furtivos y venenos. Se oculta en una cabaña cercana al huerto del Lago Espejo y sorprende a los viajeros desprevenidos.",
+            notes = "Morgaine es una espía de la Hermandad Defias que se esconde en una cabaña cerca del huerto del Lago Espejo. Allí espera a quienes pasan sin advertir su presencia. Los ataques furtivos y el veneno son sus recursos para sorprender a los viajeros que se acercan a su refugio.",
             locations = {
                 {30.8,64.8},{31.2,65.6},{31.4,64.4},{31.6,64.4},{31.6,64.8},
                 {31.6,65.6},
@@ -85,7 +85,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una enorme araña que protege su nido entre las telarañas de las galerías más profundas de la Cantera de Jaspe. Su agresividad mantiene alejados a mineros y exploradores.",
+            notes = "En las galerías profundas de la Cantera de Jaspe, Madre Colmillo guarda un nido rodeado de telarañas. Su gran tamaño se hace visible cuando se mueve entre los hilos que cubren el lugar. La araña defiende a su cría y arremete contra mineros o exploradores que se acercan al nido.",
             locations = {
                 {60.4,47.0},{61.2,47.2},{61.4,47.8},{61.4,48.8},{61.6,47.4},
                 {61.8,47.8},
@@ -101,7 +101,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un feroz gnoll de la tribu Zarparrío que merodea entre los campamentos próximos al Lago del Hito. Su fuerza y temperamento territorial lo convierten en una amenaza para los intrusos.",
+            notes = "Fedfennel pertenece a la tribu de los gnolls Zarparrío y merodea por sus campamentos cerca del Lago del Hito. Considera esas tierras su territorio y enfrenta a quienes pasan demasiado cerca. Su fuerza se hace evidente cuando sale de los asentamientos para rechazar a un intruso.",
             locations = {
                 {64.4,39.4},{65.0,40.4},{65.0,43.0},{65.2,37.8},{65.2,42.4},
                 {65.4,39.2},{65.4,41.2},{65.6,44.2},{66.2,39.0},{66.2,41.0},
@@ -127,7 +127,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un agresivo guerrero gnoll Zarparrío que patrulla los campamentos cercanos al Cuartel de Arroyoeste. Destaca por su ferocidad y acostumbra a enfrentarse a los aventureros que invaden su territorio.",
+            notes = "Bronco Mordeveloz es un guerrero de los gnolls Zarparrío que patrulla los campamentos en torno al Cuartel de Arroyoeste. Su ronda transcurre por las tierras que la tribu defiende. Si algún aventurero cruza esos parajes, el gnoll puede lanzarse contra él con la ferocidad que le ha dado nombre.",
             locations = {
                 {23.6,89.8},{23.6,91.8},{23.8,86.2},{24.0,92.6},{24.6,87.4},
                 {24.8,91.4},{25.0,90.0},{25.2,92.4},{25.4,92.8},{25.4,93.8},

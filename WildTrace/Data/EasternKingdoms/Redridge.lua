@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de agua",
             tameable = false,
-            notes = "Un poderoso elemental acuático que recorre las profundidades del Lago Sempiterno y las corrientes cercanas. Su cuerpo de agua turbulenta y su naturaleza agresiva amenazan a quienes se aproximan.",
+            notes = "Aqualon es un elemental cuyo cuerpo está hecho de agua turbulenta. Recorre las profundidades del Lago Sempiterno y las corrientes que lo rodean, en las Montañas Crestagrana. Si alguien se acerca a esos parajes, el elemental responde con la fuerza del agua que lo forma.",
             locations = {
                 {46.2,57.8},{46.4,59.2},{46.4,60.2},{46.6,58.6},{47.0,60.8},
                 {47.4,57.2},{47.4,60.0},{47.6,58.4},{47.6,58.8},{48.2,59.6},
@@ -50,7 +50,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una enorme araña que acecha entre las estructuras abandonadas y los alrededores del Molino de Alther. Se oculta entre la vegetación y sorprende a los viajeros que atraviesan sus dominios.",
+            notes = "Castañeta es una araña enorme que se oculta entre la vegetación y las construcciones abandonadas cerca del Molino de Alther. Su refugio queda junto a los caminos de las Montañas Crestagrana. Desde la maleza acecha a los viajeros y sale cuando ya se encuentran a su alcance.",
             locations = {
                 {48.4,41.2},{49.2,36.0},{49.2,41.8},{49.8,37.4},{50.0,41.0},
                 {50.2,37.8},{50.4,39.6},{50.4,42.2},{50.4,43.0},{50.6,42.4},
@@ -85,7 +85,7 @@ WT.RegisterZone({
             creatureType = "Gigante",
             creatureSubtype = "Gigante de piedra",
             tameable = false,
-            notes = "Un gigantesco ser de roca que recorre los senderos montañosos al este del Lago Sempiterno. Su cuerpo pétreo y su enorme fuerza representan un peligro para los exploradores.",
+            notes = "Corapetra es un gigantesco ser de roca que recorre los senderos al este del Lago Sempiterno. Su cuerpo pétreo puede confundirse con el terreno de las Montañas Crestagrana hasta que se pone en marcha. Si se tropieza con un explorador, su enorme fuerza hace peligroso el encuentro.",
             locations = {
                 {86.4,49.8},{87.0,55.4},{87.6,69.0},{88.0,70.2},{88.2,63.4},
                 {88.4,64.4},{88.4,64.6},{88.4,65.6},{88.4,67.2},{88.4,68.4},
@@ -104,7 +104,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco Roca Negra",
             tameable = false,
-            notes = "Un poderoso guerrero orco del clan Roca Negra que custodia el campamento de Render. Armado con una pesada maza defiende agresivamente las posiciones de su clan.",
+            notes = "Kazon es un guerrero orco del clan Roca Negra que custodia el campamento de Render. Lleva una maza pesada con la que defiende las posiciones de su clan. Quien se acerque por los senderos de las Montañas Crestagrana puede encontrarlo vigilando el paso hacia el campamento.",
             locations = {
                 {33.0,6.6},{34.0,7.4},{34.2,6.2},{34.4,8.2},{34.4,8.6},
                 {34.4,10.0},{34.6,7.6},{34.8,7.4},{35.0,9.6},{35.0,11.4},
@@ -129,7 +129,7 @@ WT.RegisterZone({
             creatureType = "Dragonante",
             creatureSubtype = "Cría de dragón negro",
             tameable = false,
-            notes = "Una peligrosa cría de dragón negro que sobrevuela las colinas y senderos cercanos a Tres Caminos. Su vuelo errático y sus ataques amenazan a los viajeros desprevenidos.",
+            notes = "Llamagruños es una cría de dragón negro que sobrevuela las colinas y caminos próximos a Tres Caminos. Su vuelo errático la lleva de un sector a otro de las Montañas Crestagrana. Los viajeros que cruzan esos senderos pueden verla cambiar de rumbo antes de lanzarse al ataque.",
             locations = {
                 {34.8,65.2},{35.0,66.0},{35.0,66.6},{35.4,62.6},{35.4,67.8},
                 {35.6,68.4},{36.0,66.2},{36.2,64.4},{36.2,66.6},{36.4,65.4},
@@ -154,7 +154,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un sigiloso gnoll de la tribu Pielsombra que acecha cerca de la Torre de Ilgalar. Aprovecha su capacidad de ocultarse para sorprender a quienes atraviesan los campamentos y senderos cercanos.",
+            notes = "Rohh el Silencioso es un gnoll Pielsombra que acecha cerca de la Torre de Ilgalar. Se oculta entre los campamentos y los caminos de las Montañas Crestagrana, donde espera a los viajeros que pasan. Su habilidad para ocultarse le permite sorprender a quien se adentra en ese sector.",
             locations = {
                 {65.6,40.4},{72.2,40.0},{72.8,41.8},{73.2,34.6},{74.0,41.8},
                 {74.2,41.2},{74.8,38.0},{75.2,41.4},{75.2,41.8},{75.4,30.0},
@@ -183,7 +183,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un agresivo gnoll que patrulla los campamentos próximos al cruce de Tres Caminos. Vigila los senderos comerciales y ataca a los aventureros que se acercan a su territorio.",
+            notes = "Rompecostillas es un gnoll que patrulla los campamentos próximos a Tres Caminos. Desde allí vigila los senderos comerciales de las Montañas Crestagrana. Quien se aparte del camino y se acerque a los asentamientos puede encontrarse con él defendiendo los terrenos que considera suyos.",
             locations = {
                 {13.0,65.0},{13.0,67.6},{13.0,68.8},{13.4,62.2},{13.4,62.8},
                 {13.4,66.0},{13.6,62.6},{13.8,59.4},{13.8,60.0},{14.0,61.0},
@@ -224,7 +224,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un extraño múrloc de piel violácea que nada por las profundidades del Lago Sempiterno. Se desplaza rápidamente entre las aguas orientales y ataca a quienes invaden su territorio.",
+            notes = "Squiddic es un múrloc de piel violácea que nada por las profundidades del Lago Sempiterno. Se mueve con rapidez entre las aguas orientales y sale al encuentro de quienes invaden su territorio. Su color ayuda a distinguirlo cuando se acerca por debajo de la superficie.",
             locations = {
                 {34.4,46.6},{35.0,48.2},{35.0,51.2},{35.0,52.0},{35.6,58.0},
                 {35.8,57.4},{36.2,55.6},{36.8,60.2},{37.0,55.0},{37.0,55.8},

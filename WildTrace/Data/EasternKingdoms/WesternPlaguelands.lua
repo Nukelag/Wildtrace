@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un poderoso clérigo de la Cruzada Escarlata que custodia una torre fortificada en Vega del Amparo. Utiliza magia sagrada y escudos protectores mientras combate junto a sus hechiceros.",
+            notes = "El Alto Clérigo Escarlata custodia una torre fortificada en Vega del Amparo. Se lo encuentra acompañado de otros hechiceros de la Cruzada Escarlata. Si se combate dentro de la torre, el clérigo se sirve de la magia sagrada y de escudos protectores para sostener la defensa.",
             locations = {
                 {54.2,25.2},{54.4,23.8},{55.0,23.4},{55.0,23.6},
             },
@@ -33,7 +33,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Ghul",
             tameable = false,
-            notes = "Un ghul de aspecto grisáceo y cuerpo demacrado que merodea por los campos de Lágrimas de Dalson. Patrulla cerca del caldero de la Plaga buscando víctimas entre las tierras abandonadas.",
+            notes = "Crinatroz es un ghul grisáceo y demacrado que merodea por los campos de Lágrimas de Dalson. Pasa cerca del caldero de la Plaga y busca víctimas entre los terrenos abandonados. Su figura se distingue entre los cultivos cuando sale a los caminos que rodean el caldero.",
             locations = {
                 {41.8,53.2},{43.2,54.6},{43.6,52.8},{44.2,50.4},{44.2,52.0},
                 {44.2,54.4},{45.0,50.2},{45.2,51.0},{45.4,52.0},{45.4,52.8},
@@ -54,7 +54,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un experimentado herrero de la Cruzada Escarlata que trabaja en las forjas de Vega del Amparo. Protege sus herramientas y valiosos planos de herrería de los intrusos.",
+            notes = "El Herrero Escarlata trabaja en las forjas de Vega del Amparo al servicio de la Cruzada Escarlata. Allí guarda las herramientas y planos de su oficio. Quien entra en la fragua sin permiso puede encontrar al herrero dispuesto a enfrentarse a los intrusos para protegerlos.",
             locations = {
                 {41.4,13.4},{42.2,12.4},{42.6,12.4},{43.0,12.8},{43.2,15.0},
                 {43.4,14.0},{44.0,11.0},{44.0,14.6},{44.2,12.4},{44.2,16.2},
@@ -75,7 +75,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un despiadado interrogador de la Cruzada Escarlata que permanece en una torre cercana a las minas de Vega del Amparo. Defiende ferozmente su posición acompañado por otros cruzados.",
+            notes = "El Interrogador Escarlata permanece en una torre cercana a las minas de Vega del Amparo. Lo acompañan otros miembros de la Cruzada, que ocupan con él esa posición. Los viajeros que suben a la torre pueden enfrentarse al interrogador y a los cruzados que lo rodean.",
             locations = {
                 {43.0,14.2},{43.0,15.0},{43.4,15.8},{43.6,15.8},{43.6,16.6},
                 {44.2,14.4},{44.2,18.6},{44.4,14.8},{45.4,13.4},{45.4,14.2},
@@ -96,7 +96,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un severo representante de la justicia escarlata que patrulla las fortificaciones de Vega del Amparo. Utiliza poderosos golpes sagrados y aturdimientos contra quienes considera enemigos.",
+            notes = "El Juez Escarlata representa la justicia de su orden en las fortificaciones de Vega del Amparo. Patrulla los recintos donde la Cruzada mantiene sus defensas. Si se cruza con alguien a quien considera enemigo, lo enfrenta con golpes de poder sagrado capaces de aturdirlo.",
             locations = {
                 {40.4,17.6},{40.8,18.0},{41.0,14.6},{42.2,17.2},{42.2,18.2},
                 {42.4,18.8},{42.6,18.4},{42.6,18.6},{42.6,20.4},{43.2,10.6},
@@ -114,7 +114,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Cenagoso",
             tameable = false,
-            notes = "Un enorme elemental de vegetación corrupta que habita las profundidades de la Cueva del Llanto. Permanece entre otros seres pantanosos y protege agresivamente su refugio subterráneo.",
+            notes = "La Cáscara es un elemental de vegetación corrupta que habita en lo profundo de la Cueva del Llanto. Permanece entre otros seres pantanosos, lejos de la entrada. Sus dominios se extienden por el interior de la gruta, donde arremete contra quienes se adentran en su refugio.",
             locations = {
                 {61.2,35.4},{61.2,36.0},{61.4,37.6},{61.8,36.4},{61.8,37.6},
                 {62.0,36.6},{62.2,35.4},{62.6,34.8},{62.6,37.4},{63.0,32.4},
@@ -133,7 +133,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un siniestro nigromante al servicio del Azote que merodea por las criptas y cementerios cercanos a la Tumba de Uther. Utiliza magia de las sombras e invoca esqueletos.",
+            notes = "Lord Maldazzar es un nigromante del Azote que merodea por las criptas y cementerios cercanos a la Tumba de Uther. Los muertos de esos parajes sirven a su magia. Cuando alguien lo enfrenta, recurre a conjuros de sombras e invoca esqueletos para que peleen a su lado.",
             locations = {
                 {44.0,81.4},{44.6,81.2},{47.6,81.2},{48.4,72.0},{48.4,77.4},
                 {48.6,77.2},{48.8,80.4},{48.8,81.0},{49.0,75.4},{49.2,73.4},
@@ -155,7 +155,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Abominación",
             tameable = false,
-            notes = "Una enorme abominación formada por restos de cadáveres que recorre los caminos y campos infestados. Sus mordeduras putrefactas debilitan a los enemigos y sus golpes pueden derribarlos.",
+            notes = "Putridus es una abominación hecha de restos de cadáveres que recorre los caminos y campos infestados. Su cuerpo enorme es fácil de distinguir cuando sale a terreno abierto. Quien lo enfrenta de cerca puede quedar debilitado por sus mordeduras putrefactas o caer derribado por sus golpes.",
             locations = {
                 {36.0,64.8},{37.8,64.8},{37.8,67.0},{38.4,70.8},{38.6,69.0},
                 {38.6,70.4},{38.8,68.2},{39.0,66.0},{39.0,70.8},{39.4,67.0},
@@ -184,7 +184,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un corpulento capataz que vigila las instalaciones mineras y madereras de Vega del Amparo. Destaca por su enorme fuerza física y sus contundentes ataques cuerpo a cuerpo.",
+            notes = "Jerris es un capataz corpulento que vigila las instalaciones mineras y madereras de Vega del Amparo. Se mueve por los puestos de trabajo de ambos oficios. Cuando alguien irrumpe en las instalaciones, defiende su posición de cerca, con golpes que dejan ver su fuerza física.",
             locations = {
                 {41.0,15.2},{44.6,14.8},{44.6,19.0},{44.8,14.4},{44.8,16.8},
                 {45.2,10.2},{45.2,13.0},{45.4,9.4},{45.4,10.6},{45.4,15.6},
@@ -206,7 +206,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un severo capataz que supervisa a los trabajadores del Aserradero Crestanorte. Patrulla entre las tiendas y las instalaciones madereras mientras protege los valiosos suministros del campamento.",
+            notes = "Marcrid supervisa a los trabajadores del Aserradero Crestanorte. Su ronda pasa entre las tiendas y las instalaciones de la explotación maderera. Además de vigilar a los trabajadores, el capataz protege los suministros que se guardan en el campamento.",
             locations = {
                 {43.6,34.8},{44.0,33.2},{44.0,36.0},{44.4,33.8},{44.6,34.2},
                 {44.6,35.0},{44.6,38.4},{44.8,32.8},{45.0,35.6},{45.2,37.4},
@@ -227,7 +227,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un temible verdugo de la Cruzada Escarlata que custodia las torres y fortificaciones de Vega del Amparo. Su pesada armadura y sus ataques contundentes intimidan a los intrusos.",
+            notes = "El Verdugo Escarlata custodia las torres y fortificaciones de Vega del Amparo para la Cruzada Escarlata. Puede reconocerse por la pesada armadura con la que recorre aquellas posiciones. Si un intruso avanza hasta sus defensas, el verdugo sale a su encuentro con golpes contundentes.",
             locations = {
                 {44.2,18.4},{44.2,18.6},{44.8,19.0},{45.2,17.2},{45.2,18.0},
                 {45.2,19.8},{45.8,18.4},{45.8,18.6},{45.8,19.6},{45.8,21.0},

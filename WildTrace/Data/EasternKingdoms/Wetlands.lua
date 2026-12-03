@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Sin categoría",
             creatureSubtype = "Cieno",
             tameable = false,
-            notes = "Una enorme masa de cieno oscuro y translúcido que se oculta entre las colinas al sur del Puerto de Menethil. Acecha sobre los campamentos múrlocs y utiliza sustancias venenosas para atacar.",
+            notes = "Barrosín es una gran masa de cieno oscuro y translúcido que se esconde entre las colinas al sur del Puerto de Menethil. Desde esos terrenos acecha cerca de los campamentos múrlocs. Si se enfrenta a quien pasa por allí, la criatura ataca con sustancias venenosas.",
             locations = {
                 {10.8,69.4},{11.2,71.4},{11.4,69.6},{11.8,69.4},{11.8,69.6},
                 {12.0,70.6},{13.2,68.0},{13.6,68.4},{13.8,68.6},{14.2,66.4},
@@ -35,7 +35,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco",
             tameable = false,
-            notes = "Un poderoso orco Faucedraco que vigila los campamentos próximos a las excavaciones de las ruinas de Angerfang. Utiliza magia elemental de fuego y protege ferozmente las posiciones de su clan.",
+            notes = "Garneg Hullacráneo es un orco Faucedraco que vigila los campamentos cercanos a las excavaciones de Angerfang. Las ruinas y los puestos de su clan delimitan el terreno por el que se mueve. Ante los intrusos, Garneg recurre a la magia elemental y usa el fuego para defender esas posiciones.",
             locations = {
                 {30.6,39.4},{31.4,41.2},{37.0,44.0},{37.0,46.4},{37.0,47.0},
                 {37.0,47.8},{38.2,45.4},{38.4,46.0},{38.6,46.2},{39.2,46.6},
@@ -57,7 +57,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de pantano",
             tameable = false,
-            notes = "Un extraño elemental de aspecto vegetal que recorre lentamente las aguas estancadas del Pantano del Crepúsculo. Utiliza raíces enredadoras para inmovilizar a quienes se acercan a sus dominios.",
+            notes = "Lodalow es un elemental de aspecto vegetal que recorre las aguas estancadas del Pantano del Crepúsculo. Avanza despacio entre el agua y la vegetación. Cuando alguien se acerca, el elemental se vale de raíces que se enroscan en los pies del intruso y lo sujetan en el pantano.",
             locations = {
                 {17.2,28.6},{17.4,26.8},{17.4,28.0},{18.0,26.2},{18.0,26.8},
                 {18.2,27.6},{18.4,29.2},{18.4,30.6},{18.6,27.4},{18.6,29.4},
@@ -89,7 +89,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco",
             tameable = false,
-            notes = "Un corpulento guerrero del clan Faucedraco que patrulla los campamentos orcos cercanos a los caminos del interior. Su armamento pesado y su agresividad lo convierten en un adversario peligroso.",
+            notes = "El Maestro de batalla Faucedraco es un guerrero corpulento del clan orco que ocupa los campamentos del interior de Humedales. Su patrulla enlaza los puestos cercanos a los caminos. Lleva un armamento pesado con el que defiende las posiciones que se le han confiado.",
             locations = {
                 {42.2,40.8},{42.2,44.6},{42.4,42.8},{42.4,44.4},{42.8,42.6},
                 {42.8,43.8},{43.0,40.6},{43.0,42.4},{44.2,43.2},{44.2,44.0},
@@ -114,7 +114,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco",
             tameable = false,
-            notes = "Un temido señor de la guerra Faucedraco que dirige a sus guerreros desde una torre fortificada en el paso de Dun Algaz. Protege ferozmente el acceso a sus posiciones.",
+            notes = "Ma'ruk Vermiscala es un señor de la guerra del clan Faucedraco. Desde una torre fortificada en el paso de Dun Algaz dirige a sus guerreros. La torre controla el acceso a sus posiciones, y Ma'ruk defiende con ferocidad el paso cuando algún viajero intenta atravesarlo.",
             locations = {
                 {47.2,74.0},{47.4,74.6},{47.4,75.8},{47.8,74.6},{47.8,75.6},
                 {47.8,77.0},{48.0,74.2},{48.2,73.4},{48.4,78.6},{48.6,75.0},
@@ -132,7 +132,7 @@ WT.RegisterZone({
             creatureSubtype = "Raptor",
             tameable = true,
             petFamily = "Raptor",
-            notes = "Una imponente hembra raptor que habita las profundas cavernas de la Cresta de los Raptors. Protege su territorio mediante feroces ataques y emite poderosos chillidos para atraer a otros raptores.",
+            notes = "Tajobuche es una matriarca raptor que habita las cavernas profundas de la Cresta de los Raptors. Defiende esos túneles como propios y arremete cuando alguien los invade. Sus chillidos resuenan dentro de la cueva y pueden atraer a otros raptores hacia el lugar del encuentro.",
             locations = {
                 {67.2,29.2},{67.4,28.4},{67.4,30.2},{67.4,30.8},{67.4,31.6},
                 {67.6,30.6},{67.6,32.0},{67.8,27.8},{69.0,28.4},{69.2,28.8},
@@ -150,7 +150,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un feroz gnoll que deambula por los terrenos pantanosos cercanos a los campamentos de su tribu. Patrulla las orillas y senderos del Pantano del Crepúsculo buscando presas desprevenidas.",
+            notes = "Osañicol es un gnoll que deambula por los pantanos cercanos a los campamentos de su tribu. Patrulla los senderos y las orillas del Pantano del Crepúsculo, donde busca presas que se aparten del camino. Sus rondas unen el terreno húmedo con los alrededores de los asentamientos.",
             locations = {
                 {30.0,30.6},{30.2,29.0},{30.2,30.0},{30.4,33.0},{30.6,30.0},
                 {30.6,31.2},{32.0,34.2},{32.2,31.4},{32.4,32.8},{32.8,29.0},
@@ -173,7 +173,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una peligrosa araña gigante que permanece oculta en las galerías más profundas de la Roca de Thelgen. Acecha entre las telarañas y es conocida por su valioso botín.",
+            notes = "La Viuda sanguijuela permanece en las galerías más profundas de la Roca de Thelgen. Su cuerpo de araña gigante queda oculto tras las telarañas que cubren esos pasajes. Quien sigue los túneles hasta el interior de la roca se adentra en el lugar desde el que acecha.",
             locations = {
                 {45.6,63.4},{45.6,63.8},{46.0,62.2},{46.2,64.8},{46.6,64.0},
                 {46.6,65.4},{46.6,65.6},{46.8,61.4},{46.8,62.8},{47.0,61.6},

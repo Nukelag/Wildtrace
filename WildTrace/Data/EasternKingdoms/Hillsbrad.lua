@@ -19,7 +19,7 @@ WT.RegisterZone({
             creatureSubtype = "Oso",
             tameable = true,
             petFamily = "Oso",
-            notes = "Un enorme oso negro que recorre las colinas montañosas próximas al Castillo de Durnholde. Su imponente tamaño y temperamento territorial lo convierten en un peligro para los viajeros.",
+            notes = "Gran Samras es un enorme oso negro que recorre las colinas en torno al Castillo de Durnholde. Considera las laderas próximas a la fortaleza parte de su territorio. Su tamaño lo distingue entre los árboles, y quien se acerque demasiado puede provocar la reacción del oso.",
             locations = {
                 {71.4,28.2},{71.4,28.8},{71.8,28.4},{72.0,30.0},{72.2,28.6},
                 {72.4,27.4},{72.6,27.6},{72.6,29.0},{73.0,27.2},{73.8,32.0},
@@ -41,7 +41,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Naga",
             tameable = false,
-            notes = "Una peligrosa sirena naga que patrulla las playas y aguas poco profundas de la costa cercana a Costasur. Vigila los asentamientos de su especie y ataca a los intrusos.",
+            notes = "Lady Zephris es una sirena naga que patrulla las playas próximas a Costasur. Su ronda la lleva también por las aguas poco profundas, entre los asentamientos que ocupa su especie. Ataca a quienes se acercan a esos puestos desde tierra firme o desde el agua.",
             locations = {
                 {56.2,73.6},{57.4,72.8},{57.6,68.2},{57.8,69.2},{58.0,70.0},
                 {58.0,71.2},{58.4,72.4},{58.4,72.6},{58.4,74.4},{58.6,70.4},
@@ -68,7 +68,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un agresivo múrloc de tonalidades grisáceas que patrulla las playas occidentales. Merodea entre los campamentos de su especie y las aguas costeras en busca de intrusos.",
+            notes = "Rasgabranquia es un múrloc grisáceo que patrulla las playas del oeste de las Laderas de Trabalomas. Se mueve entre los campamentos de los suyos y las aguas que bordean la costa. Allí busca a los intrusos que pasan frente a los asentamientos o se adentran en el agua.",
             locations = {
                 {22.2,67.6},{23.4,64.0},{23.4,64.6},{23.4,65.6},{23.4,66.6},
                 {23.6,64.4},{24.2,65.4},{24.4,65.8},{24.4,66.8},{24.6,64.0},
@@ -91,7 +91,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un feroz gnoll Mascafango que patrulla los campamentos de su tribu en las colinas orientales. Protege agresivamente su territorio y suele encontrarse rodeado de otros gnolls.",
+            notes = "Ro'Bark es un gnoll Mascafango que patrulla los campamentos de su tribu en las colinas orientales. Suele encontrarse rodeado de otros gnolls, de modo que su ronda pasa por los sectores ocupados por los suyos. Defiende con ferocidad el terreno que rodea esos asentamientos.",
             locations = {
                 {61.0,60.8},{61.4,59.8},{61.8,60.6},{62.2,58.2},{62.2,63.2},
                 {62.4,60.2},{62.4,61.6},{62.6,61.6},{63.0,59.2},{63.0,62.8},
@@ -116,7 +116,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Enana",
             tameable = false,
-            notes = "Una veterana combatiente enana vinculada a la Alianza que custodia las fortificaciones de Dun Garok. Patrulla sus accesos y dependencias interiores defendiendo el bastión de los invasores.",
+            notes = "Tamra Pico Tormenta es una veterana combatiente enana de la Alianza que custodia el bastión de Dun Garok. Patrulla tanto los accesos como las dependencias interiores de la fortificación. Quien consiga franquear la entrada aún puede cruzarse con ella entre los recintos que protege.",
             locations = {
                 {64.8,65.4},{65.0,66.2},{66.8,75.6},{68.2,77.2},{68.4,78.0},
                 {68.6,77.8},{69.0,79.4},{69.4,76.2},{69.4,77.2},{69.6,78.8},
@@ -138,7 +138,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una enorme araña de color gris plateado que merodea entre los campos y árboles cercanos a Costasur. Su aspecto singular y sus ataques venenosos amenazan a los viajeros.",
+            notes = "Trepazoso es una araña enorme de color gris plateado que merodea por los campos y árboles cercanos a Costasur. Su color la distingue entre las criaturas que acechan en ese tramo de Trabalomas. Si se enfrenta a un viajero, la araña recurre al veneno.",
             locations = {
                 {23.4,53.2},{23.4,56.0},{24.0,55.2},{24.4,53.2},{24.4,53.8},
                 {24.6,53.0},{24.8,54.6},{25.2,54.4},{25.4,52.0},{25.4,55.8},
@@ -164,7 +164,7 @@ WT.RegisterZone({
             creatureType = "Dragonante",
             creatureSubtype = "Dragón rojo",
             tameable = false,
-            notes = "Un imponente dragón rojo que sobrevuela las montañas de Alterac y las tierras cercanas al río oriental. Su poderoso aliento de fuego representa una amenaza para los aventureros desprevenidos.",
+            notes = "Narillasanz es un dragón rojo que sobrevuela las montañas de Alterac y los terrenos cercanos al río oriental de Trabalomas. Su ruta une los cielos de ambas regiones. Desde las laderas puede divisarse la silueta roja del dragón, cuyo aliento de fuego amenaza a quienes lo enfrentan.",
             locations = {
                 {50.6,59.6},{51.6,56.6},{55.2,10.0},{60.0,20.4},{60.0,29.4},
                 {62.6,17.2},{63.4,15.2},{63.8,5.6},{63.8,8.8},{65.0,5.8},

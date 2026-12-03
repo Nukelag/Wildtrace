@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Espectro",
             tameable = false,
-            notes = "Un antiguo comandante condenado a vagar por las catacumbas del Cementerio de la Colina del Cuervo. Posee la inquietante capacidad de resucitar durante el combate.",
+            notes = "Bajo el Cementerio de la Colina del Cuervo vaga Yelestrón, un antiguo comandante condenado a recorrer sus catacumbas. Quienes se adentran en ellas pueden enfrentarse a él entre las tumbas. Incluso después de caer en combate, el comandante puede levantarse y volver a atacar.",
             locations = {
                 {13.4,34.4},{13.8,34.8},{14.4,33.4},{14.4,33.8},{14.6,33.8},
                 {15.0,34.8},{15.2,33.0},{15.2,35.6},{15.2,38.4},{15.4,37.0},
@@ -38,7 +38,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Huargen",
             tameable = false,
-            notes = "Un feroz huargen que domina las artes oscuras y acecha los campamentos cercanos a la Arboleda del Crepúsculo. Utiliza hechizos de fuego y sombras para combatir a los intrusos.",
+            notes = "Fenros es un huargen que domina las artes oscuras y acecha cerca de los campamentos de la Arboleda del Crepúsculo. Aunque se mueve por los terrenos próximos a ellos, su defensa se apoya en los conjuros. Cuando alguien se le enfrenta, responde con fuego y magia de las sombras.",
             locations = {
                 {57.0,49.4},{57.8,28.4},{58.0,28.6},{58.2,29.8},{58.2,44.2},
                 {58.4,33.0},{59.0,29.6},{59.2,27.8},{59.4,29.4},{59.4,31.0},
@@ -78,7 +78,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Ghul",
             tameable = false,
-            notes = "Un siniestro ghul que acecha en las catacumbas de la Colina del Cuervo. Utiliza magia de las sombras e invoca pequeños esbirros para atacar a quienes penetran en su guarida.",
+            notes = "Lord Malathrom es un ghul que acecha en las catacumbas de la Colina del Cuervo. Se oculta entre las tumbas y galerías que forman su guarida. Si un viajero llega a descubrirlo, Malathrom recurre a las sombras e invoca pequeños esbirros para salirle al paso.",
             locations = {
                 {25.6,30.2},
             },
@@ -94,7 +94,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un imponente lobo de pelaje claro que destaca por su tamaño y ferocidad. Acecha entre los árboles y las orillas del río que atraviesa los bosques septentrionales.",
+            notes = "Lupos es un lobo grande de pelaje claro que caza en los bosques septentrionales del Bosque del Ocaso. Acecha entre los árboles y en las orillas del río que atraviesa esos parajes. El color de su pelo ayuda a reconocerlo cuando sale de entre los troncos hacia la ribera.",
             locations = {
                 {20.0,27.8},{20.2,24.6},{20.2,28.8},{21.0,23.6},{21.2,26.6},
                 {21.2,28.6},{21.4,26.2},{21.4,27.8},{21.8,25.4},{21.8,26.8},
@@ -136,7 +136,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una gigantesca araña de patas rojizas y marcas verdosas que habita una cueva al este de Villa Oscura. Acecha entre las telarañas y ataca a quienes penetran en su guarida.",
+            notes = "Naraxis es una araña gigantesca de patas rojizas y marcas verdes en el abdomen. Habita una cueva al este de Villa Oscura, donde las telarañas cubren su refugio. El dibujo de su cuerpo ayuda a reconocerla cuando abandona los hilos y ataca a quien entra en la gruta.",
             locations = {
                 {83.4,49.0},{85.0,51.2},{86.0,51.8},{86.4,47.4},{86.4,48.0},
                 {86.4,49.0},{86.4,49.8},{86.4,50.6},{86.6,47.2},{86.6,49.2},
@@ -153,7 +153,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Huargen",
             tameable = false,
-            notes = "Un poderoso huargen que acecha en las profundidades de una cueva al sur de Villa Oscura. Rodeado de otros miembros de su manada utiliza el miedo para desorientar a sus enemigos.",
+            notes = "Nefaru es un huargen que acecha en las profundidades de una cueva al sur de Villa Oscura. En ese refugio se encuentra rodeado por otros miembros de su manada. Cuando combate, siembra el miedo entre sus adversarios y aprovecha la confusión en los túneles.",
             locations = {
                 {52.4,80.4},{55.0,79.0},{55.4,68.4},{55.4,73.2},{56.4,79.6},
                 {56.6,78.4},{57.0,78.6},{58.4,78.8},{58.4,80.0},{58.6,79.4},

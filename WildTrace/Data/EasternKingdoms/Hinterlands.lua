@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Vilrama",
             tameable = false,
-            notes = "Un sigiloso trol que acecha oculto entre las ruinas y senderos de Shadra'Alor. Aprovecha su capacidad de camuflaje para sorprender a los aventureros con ataques furtivos.",
+            notes = "Blancorazón es un trol que acecha entre las ruinas de Shadra'Alor. Aprovecha el terreno para ocultarse junto a los senderos que atraviesan los restos de piedra. Los aventureros que siguen esos caminos pueden descubrirlo cuando el trol abandona su escondite para atacar por sorpresa.",
             locations = {
                 {30.4,70.8},{31.2,70.6},{31.2,72.2},{31.4,73.0},{31.6,72.4},
                 {31.8,73.6},{32.0,70.2},{32.0,71.2},{32.2,68.6},{32.4,73.0},
@@ -40,7 +40,7 @@ WT.RegisterZone({
             creatureType = "Sin categoría",
             creatureSubtype = "Moco",
             tameable = false,
-            notes = "Una extraña masa de cieno oscuro que se desliza entre los estanques y terrenos pantanosos de Roca Oculta. Su cuerpo viscoso y sus emanaciones tóxicas amenazan a los exploradores.",
+            notes = "El Rik es una masa de cieno oscuro que se desliza entre los estanques y terrenos encharcados de Roca Oculta. Su cuerpo viscoso cobra forma cuando se separa del agua. Quien se acerca al cieno queda expuesto a las emanaciones tóxicas que se desprenden de él.",
             locations = {
                 {45.2,40.8},{45.4,40.4},{45.8,38.8},{45.8,40.0},{46.2,40.6},
                 {46.8,40.4},{48.0,53.0},{48.2,52.0},{48.8,47.6},{48.8,51.2},
@@ -61,7 +61,7 @@ WT.RegisterZone({
             creatureSubtype = "Tortuga",
             tameable = true,
             petFamily = "Tortuga",
-            notes = "Una enorme tortuga de caparazón extraordinariamente resistente que recorre las playas orientales próximas a la Aldea Sañadiente. Su fortaleza y singular apariencia la convierten en una presa codiciada.",
+            notes = "Espaldacerada es una gran tortuga que recorre las playas orientales cercanas a la Aldea Sañadiente. Su caparazón destaca por el grosor y le ofrece una defensa resistente frente a quienes intentan capturarla. Entre las tortugas que pasan por la orilla, esa coraza es su rasgo más reconocible.",
             locations = {
                 {73.4,89.6},{73.4,91.4},{73.4,92.2},{74.0,90.0},{74.0,90.8},
                 {74.2,88.6},{74.4,87.8},{74.6,88.6},{74.8,88.0},{75.0,86.8},
@@ -88,7 +88,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Lechúcico",
             tameable = false,
-            notes = "Un imponente lechúcico de plumaje oscuro que habita las colinas próximas a la Avanzada Quel'Danil. Utiliza poderes de la naturaleza y magia lunar para defender su territorio.",
+            notes = "Filogarra es un lechúcico de plumaje oscuro que habita en las colinas próximas a la Avanzada Quel'Danil. Se mueve por los terrenos que rodean el puesto y defiende su territorio con magia. Quienes se acercan al lechúcico pueden enfrentarse tanto a la fuerza de la naturaleza como a sus conjuros lunares.",
             locations = {
                 {26.0,65.4},{26.2,53.0},{26.2,55.2},{26.2,66.4},{26.4,54.4},
                 {26.4,64.4},{26.8,52.6},{27.0,54.0},{27.0,54.6},{27.0,64.2},
@@ -110,7 +110,7 @@ WT.RegisterZone({
             creatureType = "Gigante",
             creatureSubtype = "Gigante de piedra",
             tameable = false,
-            notes = "Un gigantesco ser de roca que recorre los senderos montañosos cercanos a la Aldea Sañadiente. Sus poderosos pisotones y su enorme fuerza representan una amenaza para los viajeros.",
+            notes = "Grimungus es una criatura gigantesca de roca que recorre los senderos montañosos cercanos a la Aldea Sañadiente. Su figura se alza entre los riscos de las Tierras del Interior. Cuando el gigante arremete, sus pasos sacuden el camino y advierten de la fuerza que lleva consigo.",
             locations = {
                 {62.4,47.0},{62.8,55.0},{63.8,48.4},{63.8,55.8},{64.2,48.6},
                 {64.2,49.8},{64.4,47.4},{64.4,57.0},{64.6,47.8},{64.6,50.0},
@@ -145,7 +145,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Alta elfa",
             tameable = false,
-            notes = "Una experimentada forestal alta elfa que protege las inmediaciones de la Avanzada Quel'Danil. Vigila los senderos cercanos al lago y utiliza su arco para combatir a los intrusos.",
+            notes = "Jalinde Dracoestío es una forestal alta elfa que protege los alrededores de la Avanzada Quel'Danil. Recorre los senderos cercanos al lago, desde donde vigila los accesos a la avanzada. Si algún intruso se acerca al puesto, Jalinde empuña el arco y lo combate a distancia.",
             locations = {
                 {27.8,44.0},{28.2,45.4},{28.2,45.6},{28.4,46.6},{28.6,45.6},
                 {28.6,46.6},{30.2,43.6},{30.4,48.2},{30.4,48.6},{30.8,47.4},
@@ -164,7 +164,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Secacorteza",
             tameable = false,
-            notes = "Un siniestro trol que permanece oculto en una pequeña cueva próxima a Hiri'watha. Utiliza poderosos hechizos de sombras para defender su refugio de los intrusos.",
+            notes = "Zul'arek, conocido como el Matagallinas, es un trol que se oculta en una pequeña cueva próxima a Hiri'watha. Su refugio queda apartado de los caminos más abiertos. Si alguien entra en la cueva, el trol lo recibe con los hechizos de sombras que emplea para defenderla.",
             locations = {
                 {22.2,57.6},{22.4,56.0},{22.4,57.2},{22.6,55.2},{23.2,56.2},
                 {23.2,57.0},{23.2,58.6},{23.4,58.0},{23.8,54.6},{23.8,56.0},
@@ -186,7 +186,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Vilrama",
             tameable = false,
-            notes = "Un poderoso hechicero trol que habita las terrazas de Jintha'Alor. Utiliza encantamientos para aumentar su velocidad de combate y magia de sombras contra quienes invaden su territorio.",
+            notes = "Mith'rethis es un hechicero trol que habita las terrazas de Jintha'Alor. Se defiende de quienes suben a sus dominios con magia de las sombras. También se vale de sus encantamientos para moverse con mayor rapidez durante la pelea, un recurso que cambia el ritmo del encuentro.",
             locations = {
                 {57.0,69.0},{57.2,71.2},{57.2,73.2},{57.4,70.0},{57.4,75.4},
                 {57.8,63.6},{58.0,68.8},{58.0,74.8},{58.2,70.8},{58.2,72.2},
@@ -211,7 +211,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Secacorteza",
             tameable = false,
-            notes = "Un feroz guerrero trol que patrulla los senderos próximos al Altar de Zul. Su temperamento violento lo lleva a entrar en un estado de furia durante el combate.",
+            notes = "Retherokk es un guerrero trol que patrulla los senderos próximos al Altar de Zul. Puede encontrarse recorriendo las tierras que rodean ese lugar de culto. Si entra en combate, se entrega a una furia que explica el sobrenombre con que se lo conoce.",
             locations = {
                 {43.4,70.8},{44.0,67.0},{44.0,71.0},{45.0,70.2},{45.2,66.8},
                 {45.4,68.4},{45.4,68.8},{45.4,71.6},{46.0,62.4},{46.0,64.4},
@@ -235,7 +235,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un viejo lobo de pelaje oscuro que merodea por las laderas occidentales cercanas a Pico Nidal. Su presencia es difícil de detectar entre la vegetación y los caminos rocosos.",
+            notes = "Viejo Saltariscos es un lobo anciano de pelaje oscuro que merodea por las laderas occidentales, cerca de Pico Nidal. Las rocas y la vegetación le permiten pasar inadvertido entre los caminos. Los viajeros pueden tenerlo cerca antes de distinguir su figura contra el terreno.",
             locations = {
                 {15.6,53.0},{16.2,55.0},{17.0,54.6},{17.2,54.4},{17.2,55.8},
                 {17.4,53.2},{17.6,54.4},{17.6,55.0},{17.6,56.0},{18.0,52.4},

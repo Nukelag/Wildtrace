@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Dragonante",
             creatureSubtype = "Dragón rojo",
             tameable = false,
-            notes = "Un imponente dragón rojo que sobrevuela las montañas y sigue el curso del río hacia Trabalomas. Su aliento de fuego y su poderosa fuerza representan una amenaza para los aventureros.",
+            notes = "Narillasanz es un dragón rojo que sobrevuela las Montañas de Alterac y sigue el curso del río hacia Trabalomas. Ese recorrido permite divisarlo tanto sobre las cumbres como en los terrenos próximos al agua. Quienes se enfrentan al dragón se exponen al fuego de su aliento.",
             locations = {
                 {23.2,77.6},{23.4,52.2},{23.4,81.0},{23.6,61.6},{23.6,79.8},
                 {23.8,81.6},{24.2,59.4},{24.4,75.8},{24.8,47.4},{24.8,47.8},
@@ -101,7 +101,7 @@ WT.RegisterZone({
             creatureSubtype = "Felino",
             tameable = true,
             petFamily = "Felino",
-            notes = "Una majestuosa felina de pelaje pardo y marcas oscuras que acecha entre las mesetas montañosas. Su sigilo y singular apariencia la convierten en una presa codiciada por los cazadores.",
+            notes = "Araga es una felina de pelaje pardo y marcas oscuras que acecha entre las mesetas de Alterac. Se mueve con sigilo por las tierras altas, donde el dibujo de su pelo ayuda a reconocerla cuando se deja ver. Su aspecto la ha convertido en una presa apreciada por los cazadores.",
             locations = {
                 {28.4,86.6},{28.8,73.2},{29.0,83.6},{29.4,71.6},{29.8,73.8},
                 {29.8,86.6},{30.0,71.4},{30.0,72.6},{30.2,70.2},{30.2,74.8},
@@ -125,7 +125,7 @@ WT.RegisterZone({
             creatureSubtype = "Tortuga",
             tameable = true,
             petFamily = "Tortuga",
-            notes = "Una vieja tortuga de caparazón azulado que recorre lentamente las orillas del lago Lordamere cerca de la antigua cúpula de Dalaran. Su resistencia y aspecto singular la distinguen de las demás.",
+            notes = "Cascarrabias Ben es una tortuga vieja de caparazón azulado. Avanza despacio por las orillas del lago Lordamere, en los tramos cercanos a la antigua cúpula de Dalaran. Entre las tortugas del lago, el tono de su caparazón y su resistencia permiten reconocerla.",
             locations = {
                 {14.0,55.2},{14.2,54.2},{15.0,53.2},{15.0,53.8},{16.0,52.8},
                 {17.6,52.8},{18.0,52.4},{18.8,52.0},{19.2,51.0},{19.4,50.4},
@@ -150,7 +150,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de tierra",
             tameable = false,
-            notes = "Un poderoso elemental de piedra que patrulla el camino entre Strahnbrad y el Paso del Viento Gélido. Sus violentos pisotones sacuden la tierra y derriban a los viajeros.",
+            notes = "Furia de piedra patrulla el camino que une Strahnbrad con el Paso del Viento Gélido. El elemental puede confundirse con las rocas del camino hasta que se mueve. Cuando descarga uno de sus pisotones, la sacudida del suelo basta para derribar a quienes pisan el mismo sendero.",
             locations = {
                 {61.8,37.8},{62.2,36.0},{62.4,37.2},{62.6,36.8},{63.0,38.0},
                 {63.2,38.8},{63.2,50.0},{63.2,50.8},{63.4,39.6},{63.4,48.4},
@@ -185,7 +185,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un peligroso miembro del Sindicato que vigila las ruinas de Strahnbrad. Merodea cerca del pozo central y las viviendas abandonadas donde su organización mantiene posiciones.",
+            notes = "Gravis Nudocorredizo vigila las ruinas de Strahnbrad para el Sindicato. Merodea por las viviendas abandonadas de la aldea, donde la organización mantiene sus posiciones. El pozo central queda dentro de su ronda y sirve de referencia para encontrarlo entre las casas.",
             locations = {
                 {56.0,44.8},{56.2,43.6},{56.8,48.6},{57.0,42.8},{57.2,42.2},
                 {57.2,45.0},{57.4,47.2},{57.4,49.6},{57.8,42.2},{57.8,46.4},
@@ -211,7 +211,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un joven integrante del Sindicato que frecuenta los campamentos de su organización. Destaca por su nivel inferior al de los combatientes que lo rodean y su comportamiento agresivo.",
+            notes = "Jimmy el Sangrador es uno de los jóvenes combatientes del Sindicato. Frecuenta los campamentos de la organización en las Montañas de Alterac, rodeado de otros hombres de armas. Su juventud se advierte entre sus compañeros, y basta acercarse a su puesto para provocar una respuesta agresiva.",
             locations = {
                 {47.4,82.4},{47.4,83.2},{48.0,82.2},{48.2,83.8},{48.4,82.8},
                 {48.6,81.0},{48.6,82.2},{48.6,82.8},{48.6,84.4},{49.0,86.8},
@@ -231,7 +231,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un enorme ogro de dos cabezas perteneciente a los Aplastacresta que habita las cavernas de su fortaleza. Utiliza poderosos ataques y magia de fuego para defender su territorio.",
+            notes = "Lo'Grosh pertenece a los ogros Aplastacresta y se distingue entre ellos por sus dos cabezas. Habita las cavernas de su fortaleza, en Alterac. La fuerza de sus golpes le sirve en los túneles estrechos, donde también recurre a la magia de fuego para defender su territorio.",
             locations = {
                 {47.4,32.2},{47.6,32.4},{47.6,33.0},{48.0,34.2},{48.0,34.8},
                 {51.0,48.6},{51.4,46.4},{51.4,47.4},{51.4,47.8},{51.6,47.4},
@@ -250,7 +250,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Yeti",
             tameable = false,
-            notes = "Un gigantesco yeti de pelaje grisáceo que merodea entre las montañas nevadas próximas a las Ruinas de Alterac. Su fuerza y agresividad amenazan a quienes recorren los senderos cercanos.",
+            notes = "Skhowl es un yeti descomunal de pelaje grisáceo que merodea por las montañas nevadas alrededor de las Ruinas de Alterac. Su tamaño destaca cuando cruza los senderos que rodean las ruinas. Si un viajero se aventura en su territorio, el yeti puede arremeter con toda su fuerza.",
             locations = {
                 {28.0,59.6},{28.4,59.2},{28.4,61.2},{29.2,52.4},{29.2,53.2},
                 {29.2,58.8},{29.4,57.6},{29.4,59.6},{29.4,60.8},{29.8,58.4},

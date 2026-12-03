@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Amani",
             tameable = false,
-            notes = "Un feroz guerrero Amani que patrulla los senderos cercanos al lago Elrendar. Su carácter agresivo y su experiencia en combate lo convierten en una amenaza para los aventureros.",
+            notes = "Tregla es un guerrero Amani que patrulla los senderos cercanos al lago Elrendar, en el Bosque Canción Eterna. Su experiencia se nota en la forma de enfrentarse a quienes cruzan por allí. El trol defiende con ferocidad los caminos que recorre.",
             locations = {
                 {62.0,78.6},{62.2,78.4},{62.4,79.8},{63.0,79.2},{63.2,79.8},
                 {63.4,77.0},{63.4,78.0},{63.6,77.4},{63.6,78.0},{63.6,78.8},
@@ -44,7 +44,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental arcano",
             tameable = false,
-            notes = "Una entidad elemental de naturaleza arcana que merodea cerca de la Aguja Ocaso. Atraída por las energías mágicas del entorno, representa un peligro para quienes exploran sus alrededores.",
+            notes = "Eldinarcus es una entidad arcana que ronda la Aguja Ocaso. La energía mágica de los alrededores la atrae, y por eso su presencia se concentra en los terrenos próximos a la torre. Quien se adentra en ese lugar puede encontrarse con el elemental siguiendo el mismo rastro de magia.",
             locations = {
                 {68.2,45.4},{68.4,45.8},{68.4,46.6},{68.6,45.4},{68.6,45.8},
                 {69.2,48.0},{69.2,51.0},{69.4,47.2},{69.4,49.2},{69.4,49.6},

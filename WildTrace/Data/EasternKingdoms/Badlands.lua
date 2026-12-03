@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Goblin",
             tameable = false,
-            notes = "Un experimentado excavador goblin que dirige labores mineras en las galerías de Uldaman. Se encuentra entre los túneles y salas comunes exteriores de la antigua ciudad, rodeado de trabajadores y troggs, y defiende ferozmente su territorio utilizando técnicas de combate defensivas.",
+            notes = "Palatiro es un excavador goblin que dirige los trabajos mineros en las galerías exteriores de Uldaman. Su ronda transcurre entre los túneles y las salas comunes de la antigua ciudad, donde se mezclan trabajadores y troggs. Defiende las excavaciones y sabe resistir cuando alguien lo enfrenta en los pasadizos.",
             locations = {
                 {45.4,12.6},{46.0,13.0},{47.6,14.0},
             },
@@ -33,7 +33,7 @@ WT.RegisterZone({
             creatureType = "Mecánico",
             creatureSubtype = "Robot",
             tameable = false,
-            notes = "Una misteriosa unidad mecánica de recuperación a larga distancia que recorre las tierras áridas buscando objetivos desconocidos. Emite mensajes sobre formas de vida detectadas y patrones de búsqueda mientras deambula por las regiones meridionales del desierto.",
+            notes = "7:XT es una unidad mecánica de recuperación que recorre el sur de Tierras Inhóspitas. Mientras deambula por el desierto, anuncia que ha detectado formas de vida y enuncia sus patrones de búsqueda. En sus mensajes se oye el protocolo que sigue la máquina, aunque su objetivo sigue siendo un misterio.",
             locations = {
                 {2.8,79.8},{3.2,78.0},{3.4,79.4},{3.6,79.2},{3.8,80.0},
                 {4.2,77.6},{4.2,81.0},{4.6,80.8},{11.2,67.0},{11.4,68.2},
@@ -62,7 +62,7 @@ WT.RegisterZone({
             creatureType = "Gigante",
             creatureSubtype = "Gigante",
             tameable = false,
-            notes = "Un gigantesco coloso de piedra que recorre los terrenos rocosos del suroeste de la región. Su enorme tamaño y sus devastadores golpes convierten cualquier encuentro en un combate peligroso para los viajeros que atraviesan sus dominios.",
+            notes = "Anathemus es un coloso de piedra que recorre los terrenos rocosos del suroeste de Tierras Inhóspitas. Su tamaño lo hace visible entre los riscos, sobre todo cuando cruza los pasos abiertos. Si se le corta el paso, descarga golpes tan pesados como la roca que forma su cuerpo.",
             locations = {
                 {3.6,47.8},{3.8,50.4},{4.2,49.2},{4.4,45.4},{4.4,46.4},
                 {8.2,62.6},{8.4,43.0},{8.6,43.6},{9.0,73.4},{9.4,65.2},
@@ -198,7 +198,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un feroz lobo salvaje que deambula por las extensas llanuras áridas de Tierras Inhóspitas. Caza entre las colinas y los caminos desérticos cercanos a los campamentos del suroeste, donde su aparición poco frecuente lo convierte en un hallazgo especial para los cazadores.",
+            notes = "Barnabus es un lobo salvaje de las llanuras áridas de Tierras Inhóspitas. Caza entre las colinas y los caminos desérticos próximos a los campamentos del suroeste. Quien siga su rastro debe mirar más allá de los campamentos, hacia el terreno abierto por el que suele moverse.",
             locations = {
                 {36.6,71.0},{37.0,70.2},{37.8,68.4},{37.8,70.4},{37.8,70.6},
                 {38.2,69.4},{38.8,68.4},{38.8,72.8},{39.2,69.4},{39.2,71.0},
@@ -227,7 +227,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Enano",
             tameable = false,
-            notes = "Un veterano comandante de los enanos Hierro Negro que vigila la Fortaleza de Angor. Protege las posiciones de su clan utilizando su experiencia militar y una poderosa aura de devoción que refuerza sus defensas durante el combate.",
+            notes = "El Comandante de Forjatiniebla es un veterano de los enanos Hierro Negro que vigila la Fortaleza de Angor. Su experiencia sirve a los defensores de la fortaleza cuando alguien se adentra en sus posiciones. En combate recurre a un aura de devoción que refuerza sus defensas.",
             locations = {
                 {39.4,27.4},{39.4,27.6},{39.8,27.8},{40.0,26.4},{40.2,26.6},
                 {40.4,28.6},{40.6,28.0},{40.8,25.2},{40.8,29.0},{41.2,26.2},
@@ -245,7 +245,7 @@ WT.RegisterZone({
             creatureSubtype = "Felino",
             tameable = true,
             petFamily = "Felino",
-            notes = "Un escurridizo felino de pelaje amarillento especialmente codiciado por los cazadores debido a su legendaria reputación en los primeros años de Azeroth. Aparece en varios puntos entre los riscos del norte y los alrededores de la Fortaleza de Angor, donde acecha entre las rocas.",
+            notes = "Diente partido es un felino amarillento que acecha entre los riscos del norte de Tierras Inhóspitas y los alrededores de la Fortaleza de Angor. Las rocas ofrecen cobertura al animal mientras se desplaza por distintos parajes. Su fama entre los cazadores ha hecho de este escurridizo felino un encuentro buscado.",
             locations = {
                 {38.6,40.0},{40.4,36.8},{41.8,34.2},{42.2,37.8},{43.4,36.2},
                 {43.4,36.8},{43.4,37.6},{43.6,34.2},{43.8,37.6},{44.0,35.4},
@@ -279,7 +279,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de tierra",
             tameable = false,
-            notes = "Un poderoso elemental de tierra formado por enormes bloques de roca que habita en las regiones montañosas del extremo suroeste. Sacude violentamente el suelo con sus ataques, provocando temblores capaces de aturdir y aplastar a los enemigos cercanos.",
+            notes = "Estruendor es un elemental de tierra formado por grandes bloques de roca. Habita las montañas del extremo suroeste de Tierras Inhóspitas. Cuando arremete, sus golpes hacen temblar el suelo con fuerza suficiente para aturdir a quienes se encuentran cerca de él.",
             locations = {
                 {0.8,81.0},{1.6,84.4},{1.8,83.2},{2.0,80.0},{2.2,78.8},
                 {2.2,80.6},{2.2,82.4},{2.8,81.8},{3.2,77.4},{3.2,78.4},
@@ -306,7 +306,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Gólem",
             tameable = false,
-            notes = "Un imponente gólem de piedra vinculado a las fuerzas de los enanos Hierro Negro. Patrulla las tierras occidentales próximas al Reposo del Apócrifo, donde utiliza su resistente cuerpo y ataques de fuego para enfrentarse a los intrusos.",
+            notes = "El Gólem de asedio es un constructo de piedra de los enanos Hierro Negro. Patrulla las tierras occidentales próximas al Reposo del Apócrifo, por donde lleva la presencia de su clan. Su cuerpo resiste los golpes mientras el gólem responde con ataques de fuego.",
             locations = {
                 {5.6,57.0},{5.6,59.8},{6.8,62.2},{6.8,62.8},{7.0,60.6},
                 {7.2,59.8},{8.2,62.8},{8.4,61.4},{8.4,62.2},{8.6,62.2},
@@ -353,7 +353,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Gólem",
             tameable = false,
-            notes = "Un antiguo constructo de piedra utilizado por los enanos Hierro Negro para proteger sus territorios. Merodea por las regiones septentrionales cercanas a la Fortaleza de Angor y puede inmovilizar a sus enemigos mediante sus poderosos ataques.",
+            notes = "El Gólem de guerra es un antiguo constructo de piedra empleado por los enanos Hierro Negro para proteger su territorio. Merodea por el norte de Tierras Inhóspitas, cerca de la Fortaleza de Angor. Si alguien se cruza en su camino, sus golpes pueden inmovilizar al intruso.",
             locations = {
                 {42.4,33.0},{43.0,32.0},{43.0,32.8},{43.4,30.6},{43.8,32.6},
                 {44.0,34.6},{44.4,31.2},{44.4,32.4},{44.4,33.8},{44.6,31.8},
@@ -381,7 +381,7 @@ WT.RegisterZone({
             creatureSubtype = "Carroñero",
             tameable = true,
             petFamily = "Carroñero",
-            notes = "Un gigantesco buitre carroñero que domina los cielos y las tierras áridas de la región. Recorre las llanuras del centro y el sur buscando alimento y anuncia su agresividad con estridentes chillidos antes de lanzarse sobre sus víctimas.",
+            notes = "Zaricotl es un buitre de gran tamaño que sobrevuela las llanuras del centro y del sur de Tierras Inhóspitas en busca de alimento. Sus chillidos se oyen en los terrenos abiertos de la región. Un grito especialmente estridente puede preceder a su descenso sobre una presa.",
             locations = {
                 {3.6,44.2},{3.8,47.2},{4.4,49.0},{4.4,52.2},{5.6,45.2},
                 {14.6,45.0},{19.0,47.6},{20.4,51.2},{20.6,47.8},{21.6,60.2},

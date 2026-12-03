@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humana",
             tameable = false,
-            notes = "Una poderosa bruja del Consejo de la Sombra que permanece entre las ruinas de Stromgarde. Utiliza magia oscura y cuenta con una súcubo para protegerse de los intrusos.",
+            notes = "Darbel Montrosa es una bruja del Consejo de la Sombra que se oculta entre las ruinas de Stromgarde. La acompaña una súcubo, cuya presencia puede revelar dónde se encuentra la hechicera entre las piedras del bastión. Darbel se defiende de los intrusos con la ayuda del demonio y sus conjuros oscuros.",
             locations = {
                 {25.2,66.2},{25.8,59.2},{25.8,66.2},{26.4,62.4},{27.0,65.2},
                 {27.2,66.0},{27.4,62.8},{27.4,63.8},{27.6,61.0},{27.6,63.6},
@@ -37,7 +37,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Kóbold",
             tameable = false,
-            notes = "Un misterioso geomántico kóbold que habita las galerías profundas del Cañón de los Mascafango. Utiliza magia elemental para defender las cavernas y los depósitos minerales de su tribu.",
+            notes = "Dagasílex es el geomántico de los kóbolds que habitan en el Cañón de los Mascafango. Se interna en las galerías profundas, cerca de los depósitos minerales que protege su tribu. Cuando alguien llega hasta esas cavernas, el geomántico recurre a la magia elemental para defenderlas.",
             locations = {
                 {82.8,32.2},{82.8,32.6},{83.6,31.4},{83.6,34.6},{84.2,32.8},
                 {84.4,28.4},{84.4,28.6},{84.4,32.2},{84.6,28.4},{84.6,28.6},
@@ -54,7 +54,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humana",
             tameable = false,
-            notes = "Una misteriosa hechicera enmascarada que frecuenta las cabañas y establos de la Mansión Norte. Utiliza magia de control mental para confundir a quienes se acercan a su refugio.",
+            notes = "Kantor es una hechicera enmascarada que frecuenta las cabañas y establos de la Mansión Norte. En esos edificios encuentra refugio y un lugar desde el que vigilar los alrededores. Si alguien llega a descubrirla, la hechicera emplea conjuros que confunden y someten la voluntad de su adversario.",
             locations = {
                 {30.2,26.2},{30.2,28.8},{31.0,27.8},{31.2,26.2},{31.2,26.6},
                 {31.8,31.8},{32.0,28.0},{32.4,26.4},{32.4,26.6},{32.4,29.6},
@@ -74,7 +74,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un corpulento ogro que habita las cavernas de los Puño de Piedra. Porta una enorme maza y desata una furia devastadora cuando se encuentra amenazado.",
+            notes = "Kovork es un ogro corpulento que habita en las cavernas de los Puño de Piedra. Lleva una maza enorme, fácil de distinguir cuando sale de las sombras de los túneles. Si se siente amenazado, se entrega a la furia y arremete con el arma que carga.",
             locations = {
                 {31.4,45.8},{31.6,45.8},{32.6,46.0},
             },
@@ -89,7 +89,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un gigantesco ogro Puño de Piedra que permanece en las cavernas del sur. Destaca por su fuerza descomunal y sus poderosos golpes capaces de aturdir a los aventureros.",
+            notes = "Molok el Triturador es un ogro de los Puño de Piedra que permanece en las cavernas del sur de Arathi. Su tamaño se hace evidente entre las paredes de la gruta. Un golpe suyo puede dejar aturdido a quien llegue hasta el territorio que defiende.",
             locations = {
                 {53.4,79.4},{53.4,79.8},{53.6,79.8},{53.8,79.4},{54.0,77.6},
                 {54.4,77.4},{54.6,78.2},{54.6,79.0},{54.8,80.2},
@@ -105,7 +105,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Secacorteza",
             tameable = false,
-            notes = "Un feroz líder guerrero de los troles Secacorteza que patrulla los campamentos cercanos a su aldea. Su agresividad y experiencia en combate lo convierten en un adversario peligroso.",
+            notes = "Nimar el Destripador dirige a los guerreros de los troles Secacorteza. Patrulla los campamentos cercanos a la aldea, por donde se extienden las posiciones de su pueblo. Su experiencia se hace visible cuando sale al encuentro de los intrusos y defiende con ferocidad los accesos de los Secacorteza.",
             locations = {
                 {60.2,71.8},{60.2,73.2},{60.4,73.8},{60.6,75.2},{61.0,73.6},
                 {61.2,71.8},{61.2,72.6},{61.4,71.2},{61.6,74.0},{61.8,72.6},
@@ -134,7 +134,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un enorme ogro que custodia los sectores ocupados por su especie en las ruinas de Stromgarde. Su cuerpo desprende una nube pestilente y utiliza poderosos venenos contra sus enemigos.",
+            notes = "Panzatroz es un ogro enorme que custodia el sector ocupado por los suyos en las ruinas de Stromgarde. Puede delatarlo una nube pestilente que emana de su cuerpo. En una pelea también recurre a venenos, de modo que acercarse al ogro expone al viajero a más de un peligro.",
             locations = {
                 {18.0,66.2},{18.8,66.0},{18.8,67.6},{19.4,64.4},{19.4,65.2},
                 {19.8,65.2},{19.8,65.6},{20.0,64.4},{20.0,66.6},{20.2,67.6},
@@ -151,7 +151,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Naga",
             tameable = false,
-            notes = "Un peligroso príncipe naga que patrulla las aguas profundas de la Cala de Faldir. Acecha entre barcos hundidos y ruinas sumergidas donde protege su territorio de los intrusos.",
+            notes = "Nazjak es un príncipe naga que patrulla las aguas profundas de la Cala de Faldir. Entre los barcos hundidos y las ruinas sumergidas hay lugares donde puede quedar oculto. Desde esos restos acecha a quienes se atreven a explorar el territorio que guarda bajo la superficie.",
             locations = {
                 {19.8,88.8},{20.2,82.4},{20.6,83.4},{20.8,84.0},{21.2,84.6},
                 {21.2,89.2},{21.2,89.6},{21.6,82.8},{21.6,86.0},{21.6,89.0},
@@ -170,7 +170,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un poderoso ogro hechicero que permanece en lo alto de una torre de Stromgarde. Utiliza magia elemental y una fuerza descomunal para defender su posición.",
+            notes = "Ruul Onapiedra es un hechicero ogro que permanece en lo alto de una torre en ruinas de Stromgarde. La torre es el punto desde el que defiende su posición. Quienes suben hasta encontrarlo se exponen tanto a sus conjuros elementales como a la fuerza de sus golpes.",
             locations = {
                 {17.4,68.4},{17.4,68.6},{18.2,68.4},{18.2,68.6},
             },
@@ -185,7 +185,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol Secacorteza",
             tameable = false,
-            notes = "Un temido hechicero de los troles Secacorteza que permanece en las profundidades de una cueva cercana a su aldea. Utiliza magia de hielo y sombras contra los intrusos.",
+            notes = "Zalas Secacorteza es un hechicero trol que habita lo profundo de una cueva cercana a la aldea de su tribu. Sus dominios quedan lejos de la entrada. Para defender los pasadizos contra los intrusos, Zalas combina conjuros de hielo con magia de las sombras.",
             locations = {
                 {66.0,82.0},{67.4,80.4},{67.4,81.2},{67.4,81.6},{67.6,80.2},
                 {67.6,80.6},{68.2,82.0},{68.6,80.8},{69.0,82.6},{69.2,79.4},

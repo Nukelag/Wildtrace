@@ -66,11 +66,21 @@ local function matchesSearch(creature, query)
 end
 
 local function setCreaturePortrait(texture, creature)
-    texture:SetTexture(0, 0, 0, 1)
-
     if creature and creature.id then
-        texture:SetTexture(TEX .. "Portraits\\" .. tostring(creature.id) .. ".tga")
+        local id = tostring(creature.id)
+        local base = TEX .. "Portraits\\"
+        local file = id .. ".tga"
+        local folder = WT.PortraitFolders and WT.PortraitFolders[id]
+
+        if folder then
+            texture:SetTexture(base .. folder .. "\\" .. file)
+            if texture:GetTexture() then return end
+        end
+        texture:SetTexture(base .. file)
+        if texture:GetTexture() then return end
     end
+
+    texture:SetTexture(0, 0, 0, 1)
 end
 
 
@@ -577,7 +587,7 @@ WT.DetailNotes:SetTextColor(0.96, 0.90, 0.78)
 WT.DetailSeal:SetTexture(TEX .. "Journal\\HuntedSeal.tga")
 WT.DetailSeal:SetWidth(180)
 WT.DetailSeal:SetHeight(180)
-WT.DetailSeal:SetPoint("BOTTOM", detail, "BOTTOM", 0, 55)
+WT.DetailSeal:SetPoint("BOTTOM", detail, "BOTTOM", 0, 4)
 WT.DetailSeal:Hide()
 
 -- Fondo del visor con el telón abierto

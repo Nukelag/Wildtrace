@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un corpulento ogro Mo'grosh que patrulla los caminos y patios de su fortaleza. Su enorme fuerza y sus violentos ataques representan una amenaza para los aventureros.",
+            notes = "Emogg el Triturador es un ogro corpulento de los Mo'grosh. Patrulla los caminos y patios de la fortaleza de su pueblo, en Loch Modan. Allí se enfrenta a los intrusos con golpes violentos, aprovechando la fuerza que le ha dado su nombre.",
             locations = {
                 {61.6,20.0},{61.8,24.0},{62.2,17.0},{62.4,19.4},{62.8,22.8},
                 {63.0,23.8},{63.4,19.0},{63.8,19.4},{64.4,20.0},{64.4,20.6},
@@ -51,7 +51,7 @@ WT.RegisterZone({
             creatureSubtype = "Crocolisco",
             tameable = true,
             petFamily = "Crocolisco",
-            notes = "Un enorme crocolisco de piel verdosa que recorre las aguas y orillas del lago central. Acecha cerca de los bancos de tierra y ataca a quienes se aproximan.",
+            notes = "El Gran crocolisco del lago es un reptil de gran tamaño y piel verdosa que recorre las aguas de Loch Modan. Se acerca también a las orillas y acecha junto a los bancos de tierra. Quienes pasan cerca del agua pueden quedar a su alcance.",
             locations = {
                 {53.2,30.8},{55.8,17.6},{56.0,19.4},{56.0,32.0},{56.8,30.2},
                 {57.0,20.6},{57.4,29.4},{57.4,30.8},{57.8,22.0},{57.8,31.4},
@@ -81,7 +81,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Kóbold",
             tameable = false,
-            notes = "Un astuto kóbold que habita las profundidades de la Mina de Fuenteplata. Armado con un hacha y acompañado por otros miembros de su especie, utiliza magia curativa para resistir durante los combates.",
+            notes = "Grizlak es un kóbold que habita en las profundidades de la Mina de Fuenteplata. Lleva un hacha y suele encontrarse junto a otros miembros de su especie, entre las galerías de Loch Modan. Cuando el combate se prolonga, recurre a la magia para sanar sus heridas.",
             locations = {
                 {34.2,26.8},{34.8,27.2},{35.4,27.8},{35.6,27.8},{36.2,26.6},
                 {36.4,26.0},
@@ -97,7 +97,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trogg",
             tameable = false,
-            notes = "Un temido jefe trogg de la tribu Rompecantos que domina los campamentos cercanos a las excavaciones del sureste. Protege agresivamente su territorio acompañado por sus guerreros.",
+            notes = "Vayachi dirige a los troggs Rompecantos que ocupan los campamentos cercanos a las excavaciones del sureste de Loch Modan. El jefe puede encontrarse entre sus guerreros, en los sectores que domina la tribu. Si alguien entra en sus tierras, reúne a los suyos para defenderlas.",
             locations = {
                 {59.6,65.2},{62.6,61.8},{62.8,62.8},{64.0,62.2},{64.0,66.8},
                 {64.4,65.8},{64.6,64.2},{65.0,65.4},{65.2,67.4},{65.4,68.4},
@@ -120,7 +120,7 @@ WT.RegisterZone({
             creatureSubtype = "Carroñero",
             tameable = true,
             petFamily = "Carroñero",
-            notes = "Una majestuosa ave carroñera de plumaje blanco y negro que sobrevuela las colinas cercanas a la Cabaña del Errante. Patrulla ampliamente los cielos buscando alimento.",
+            notes = "Lord Condar es un ave carroñera de plumaje blanco y negro que sobrevuela las colinas próximas a la Cabaña del Errante. Su búsqueda de alimento lo lleva por un tramo amplio de los cielos de Loch Modan. En vuelo, el contraste de sus plumas permite reconocerlo.",
             locations = {
                 {57.0,77.0},{60.4,77.8},{61.4,77.6},{62.2,78.0},{62.4,77.4},
                 {62.4,78.6},{62.4,79.6},{62.8,78.2},{63.4,77.4},{63.6,77.8},
@@ -143,7 +143,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trogg",
             tameable = false,
-            notes = "Un poderoso chamán trogg de la tribu Rompecantos que vigila la Excavación de Vetaferro. Suele encontrarse acompañado por otros troggs y utiliza magia para defender su territorio.",
+            notes = "Magosh es un chamán de los troggs Rompecantos que vigila la Excavación de Vetaferro. Suele verse entre otros troggs, en los terrenos que la tribu ocupa alrededor de la excavación. Si alguien se adentra allí, Magosh usa su magia para defender su posición.",
             locations = {
                 {64.6,67.4},{65.2,65.6},{66.4,69.0},{67.2,63.2},{67.4,68.4},
                 {67.4,68.6},{68.0,68.6},{68.4,68.4},{68.6,63.2},{68.8,68.4},
@@ -165,7 +165,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una enorme araña de tonalidades grisáceas que permanece oculta en una cueva entre las colinas orientales. Acecha entre sus telarañas y ataca a quienes penetran en su refugio.",
+            notes = "Shanda la Giratoria es una araña enorme y grisácea que se oculta en una cueva de las colinas orientales de Loch Modan. Su refugio está lleno de telarañas, desde las que aguarda a quien se interne en la gruta. Allí ataca a los intrusos cuando quedan a su alcance.",
             locations = {
                 {75.8,53.4},{76.2,47.2},{76.4,54.2},{76.6,49.8},{76.6,55.0},
                 {77.0,51.2},{77.2,53.0},{77.4,52.2},{77.4,53.8},{77.8,52.2},

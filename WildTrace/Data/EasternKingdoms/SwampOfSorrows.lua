@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Draenei perdido",
             tameable = false,
-            notes = "Un feroz jefe de los draenei Perdidos que dirige a sus guerreros desde el Santuario de Barbecho. Protege los campamentos de su tribu y solicita refuerzos cuando se encuentra amenazado.",
+            notes = "El Cabecilla Perdido dirige a los guerreros de su tribu desde el Santuario de Barbecho. Este draenei vigila los campamentos de los Perdidos en el Pantano de las Penas. Si su posición se ve amenazada, llama a sus compañeros para acudir juntos en defensa del asentamiento.",
             locations = {
                 {59.2,24.4},{59.4,20.4},{59.4,21.4},{59.8,20.8},{60.0,23.2},
                 {60.2,20.4},{60.6,20.6},{61.0,20.4},{61.2,21.8},{61.4,18.0},
@@ -40,7 +40,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Draenei perdido",
             tameable = false,
-            notes = "Un peculiar cocinero de los Perdidos que permanece junto a los calderos y hogueras del Santuario de Barbecho. Prepara alimentos para su tribu mientras vigila a los intrusos.",
+            notes = "El Cocinero Perdido prepara el alimento de su tribu en el Santuario de Barbecho. Se le encuentra cerca de las hogueras y los calderos, entre los campamentos de los Perdidos. Mientras trabaja, también vigila a quienes se acercan a su puesto en el pantano.",
             locations = {
                 {55.2,27.0},{58.0,25.6},{59.0,25.4},{59.2,26.0},{59.4,21.6},
                 {59.8,23.6},{60.2,20.0},{60.4,21.4},{60.4,22.8},{60.4,24.8},
@@ -66,7 +66,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un pequeño múrloc de aspecto singular que habita las cavernas próximas a la costa oriental. Merodea entre los túneles y asentamientos de su especie atacando a quienes invaden su refugio.",
+            notes = "Fingat es un múrloc pequeño que habita en las cavernas de la costa oriental del Pantano de las Penas. Merodea entre los túneles y los asentamientos costeros de su especie. Los viajeros que se adentran por los pasajes pueden encontrarlo defendiendo el refugio de los suyos.",
             locations = {
                 {60.4,86.4},{60.6,86.8},{61.0,85.6},{61.2,85.0},{61.4,83.8},
                 {62.0,87.2},{62.0,89.0},{62.2,84.4},{62.4,88.0},{62.4,89.6},
@@ -91,7 +91,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental vegetal",
             tameable = false,
-            notes = "Un enorme elemental de vegetación pantanosa que deambula entre los senderos inundados y puentes cubiertos de musgo. Utiliza espinas y raíces para defender su territorio de los intrusos.",
+            notes = "Fundespino es un elemental enorme hecho de vegetación pantanosa. Deambula por senderos inundados y cruza los puentes cubiertos de musgo del Pantano de las Penas. Si alguien le sale al paso, emplea sus espinas y las raíces del lugar para defender el terreno por el que se mueve.",
             locations = {
                 {18.8,44.8},{20.4,46.6},{21.4,46.2},{22.0,49.6},{22.2,43.8},
                 {22.2,47.6},{22.4,47.2},{22.4,52.2},{22.6,49.6},{22.8,46.0},
@@ -146,7 +146,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un peligroso múrloc que recorre las aguas poco profundas de la costa oriental. Patrulla entre los campamentos costeros y las orillas arenosas buscando aventureros que se acerquen a su territorio.",
+            notes = "Gilmorian es un múrloc que patrulla las aguas bajas de la costa oriental del Pantano de las Penas. Su ronda pasa de la orilla arenosa a los campamentos que los suyos han levantado junto al agua. Allí acecha a los viajeros que se acercan a sus dominios.",
             locations = {
                 {72.2,3.0},{74.4,5.4},{75.4,4.4},{75.8,6.4},{76.0,4.2},
                 {76.4,5.0},{76.6,95.0},{77.6,5.0},{77.6,95.4},{77.8,96.0},
@@ -187,7 +187,7 @@ WT.RegisterZone({
             creatureType = "Dragonante",
             creatureSubtype = "Dragón verde",
             tameable = false,
-            notes = "Un poderoso dragón verde que patrulla los alrededores del Templo de Atal'Hakkar. Vigila los terrenos ocupados por los dragones del Sueño y utiliza ataques venenosos contra quienes se acercan.",
+            notes = "Wyrmak es un dragón verde que patrulla los alrededores del Templo de Atal'Hakkar. Vigila los terrenos que ocupan los dragones del Sueño y se mueve por el perímetro de esas posiciones. Cuando alguien se aventura demasiado cerca del templo, el dragón responde con ataques venenosos.",
             locations = {
                 {59.6,39.4},{60.4,39.8},{61.4,40.6},{61.6,41.4},{61.8,39.8},
                 {61.8,42.2},{62.2,38.0},{62.4,39.4},{62.4,44.4},{62.4,46.4},

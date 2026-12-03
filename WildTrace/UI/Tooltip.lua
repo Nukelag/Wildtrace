@@ -41,9 +41,6 @@ function WT.ShowCreatureTooltip(owner, creature)
             end
         end
     end
-    if creature.referenceCoordinates then
-        GameTooltip:AddLine("Referencia aproximada: " .. string.format("%.1f, %.1f", creature.referenceCoordinates.x, creature.referenceCoordinates.y), 0.7, 0.7, 0.7)
-    end
     GameTooltip:AddLine("Caza: " .. WT.GetStatusLabel(creature.id), 0.7, 1.0, 0.7)
     if creature.respawn then
         GameTooltip:AddLine("Reaparición: " .. creature.respawn, 0.8, 0.8, 0.8, true)

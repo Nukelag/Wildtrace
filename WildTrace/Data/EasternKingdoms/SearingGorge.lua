@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un poderoso hechicero humano del Martillo Crepuscular que acecha las alturas de la Garganta de Fuego. Utiliza magia de sombras para atacar a los intrusos y protegerse durante el combate.",
+            notes = "Mastrogonde es un hechicero humano del Martillo Crepuscular que acecha en las alturas de la Garganta de Fuego. Se mantiene por encima de los terrenos volcánicos que atraviesan los viajeros. Su magia de sombras le sirve para atacar a quienes se le acercan y protegerse durante el encuentro.",
             locations = {
                 {13.0,40.6},{13.4,40.0},{14.0,40.6},{14.4,36.2},{14.4,37.4},
                 {14.4,37.8},{14.4,38.6},{14.4,39.6},{14.6,35.2},{14.6,37.0},
@@ -40,7 +40,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de fuego",
             tameable = false,
-            notes = "Un abrasador elemental de fuego que emerge de las profundidades volcánicas. Patrulla entre los pozos de lava y las formaciones rocosas del Caldero atacando a quienes se acercan.",
+            notes = "Escaldar es un elemental de fuego que emerge de las profundidades volcánicas de la Garganta de Fuego. Patrulla el Caldero entre los pozos de lava y las formaciones de roca. Allí, las llamas que dan cuerpo a la criatura se convierten en un arma contra quienes se acercan.",
             locations = {
                 {35.2,56.6},{35.4,56.0},{35.8,56.0},{36.2,55.2},{36.8,54.4},
                 {36.8,55.0},{37.6,55.4},{46.4,48.0},{46.4,49.6},{46.6,48.6},
@@ -64,7 +64,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Gólem de piedra",
             tameable = false,
-            notes = "Un enorme gólem de guerra de tonalidades rojizas que deambula cerca de las excavaciones de Grimesilt. Su deteriorado funcionamiento lo convierte en una amenaza para los trabajadores y viajeros.",
+            notes = "El Gólem de guerra defectuoso deambula cerca de las excavaciones de Grimesilt. La máquina, de piedra rojiza, conserva el tamaño y la fuerza de un gólem de guerra pese a la avería que sufre. Sus mecanismos descontrolados ponen en peligro a quienes trabajan en los alrededores.",
             locations = {
                 {30.2,46.6},{30.8,60.2},{31.2,46.4},{31.2,61.2},{31.6,45.8},
                 {31.8,49.6},{32.0,47.2},{32.0,47.6},{32.0,48.6},{32.0,61.2},
@@ -100,7 +100,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Enano Hierro Negro",
             tameable = false,
-            notes = "Un despiadado capataz Hierro Negro que supervisa a los esclavos en las excavaciones del Caldero. Utiliza redes para inmovilizar a sus enemigos y solicita refuerzos cuando se encuentra amenazado.",
+            notes = "Negrozón es un capataz de los enanos Hierro Negro que supervisa a los esclavos en las excavaciones del Caldero. Recorre los terrenos donde trabajan y recurre a redes para sujetar a quienes lo enfrentan. Si se ve amenazado, llama a otros para defender las posiciones de su clan.",
             locations = {
                 {39.2,24.8},{40.0,45.0},{40.4,24.2},{40.4,24.6},{40.4,35.2},
                 {40.4,36.2},{40.4,44.4},{40.8,24.2},{40.8,35.6},{41.0,25.0},
@@ -126,7 +126,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una gigantesca araña volcánica de aspecto amenazador que acecha entre las grietas rocosas y los senderos cercanos a la Montaña Roca Negra. Sus poderosas mordeduras amenazan a los viajeros.",
+            notes = "Rekk'tilac es una araña gigantesca que acecha entre las grietas y senderos cercanos a la Montaña Roca Negra. Las rocas volcánicas le ofrecen refugio junto a los caminos. Cuando sale de su escondite, puede hundir sus mandíbulas en quienes pasan demasiado cerca.",
             locations = {
                 {28.8,71.4},{29.4,70.4},{29.4,71.8},{29.8,71.6},{30.0,71.0},
                 {30.2,72.6},{30.4,70.4},{30.6,73.8},{31.2,70.6},{31.2,72.2},
@@ -155,7 +155,7 @@ WT.RegisterZone({
             creatureType = "Demonio",
             creatureSubtype = "Corcel demoníaco",
             tameable = false,
-            notes = "Un misterioso corcel demoníaco de pelaje oscuro y cascos envueltos en llamas. Galopa entre las colinas volcánicas próximas al Caldero y utiliza magia para consumir el maná de sus enemigos.",
+            notes = "Shleipnarr es un corcel demoníaco de pelaje oscuro y cascos envueltos en llamas. Galopa por las colinas volcánicas próximas al Caldero, donde el fuego acompaña cada paso de su carrera. Quien se enfrenta al corcel se expone a una magia que consume sus reservas arcanas.",
             locations = {
                 {47.2,65.8},{47.4,63.4},{49.0,61.8},{49.4,59.8},{49.4,60.6},
                 {49.6,62.8},{49.8,60.8},{50.6,61.4},{50.8,64.2},{52.8,58.8},
@@ -184,7 +184,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Elemental de magma",
             tameable = false,
-            notes = "Un imponente elemental de roca y magma que recorre las laderas próximas al Puesto del Torio. Su cuerpo incandescente y sus ataques abrasadores representan una amenaza para los exploradores.",
+            notes = "Smoldar es un elemental de roca y magma que recorre las laderas del Puesto del Torio. El calor de su cuerpo incandescente delata a la criatura entre las rocas de la Garganta de Fuego. Si alguien se acerca, el elemental se defiende con ataques abrasadores.",
             locations = {
                 {29.2,60.8},{30.0,50.8},
             },

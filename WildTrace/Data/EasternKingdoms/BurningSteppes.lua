@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Elemental",
             creatureSubtype = "Gólem mecánico",
             tameable = false,
-            notes = "Un enorme constructo de guerra averiado que deambula al norte de Roca Machacamiedo. Sus mecanismos descontrolados lo convierten en una amenaza para quienes cruzan los terrenos calcinados.",
+            notes = "El Atracador estropeado es un enorme constructo de guerra que deambula al norte de Roca Machacamiedo. Sus mecanismos han perdido el control, aunque la máquina sigue moviéndose por los terrenos calcinados. Quienes atraviesan ese sector de las Estepas Ardientes pueden verse amenazados por su movimiento errático.",
             locations = {
                 {74.0,34.0},{75.4,31.2},{76.4,29.4},{76.4,31.6},{76.6,30.6},
                 {76.8,29.8},{77.2,29.4},{77.2,31.8},{77.8,31.6},{78.0,29.2},
@@ -60,7 +60,7 @@ WT.RegisterZone({
             creatureType = "Demonio",
             creatureSubtype = "Diablillo",
             tameable = false,
-            notes = "Un peligroso diablillo demoníaco que acecha entre los ríos de lava y las ruinas volcánicas. Utiliza magia de fuego e invoca pequeños aliados para defenderse de sus enemigos.",
+            notes = "Chispa terrorífica es un diablillo que acecha entre los ríos de lava y las ruinas de las Estepas Ardientes. En ese paisaje se defiende con fuego, como las corrientes que bordean su refugio. Si necesita ayuda, convoca aliados pequeños que se unen a la pelea.",
             locations = {
                 {16.4,24.2},{21.4,48.6},{40.6,46.8},{40.8,45.2},{41.6,46.6},
                 {41.8,46.2},{42.6,45.4},{42.6,45.6},{42.6,46.8},{42.6,48.8},
@@ -84,7 +84,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un poderoso ogro que permanece oculto en las cavernas de Roca Machacamiedo. Defiende agresivamente los pasadizos interiores y las cámaras subterráneas ocupadas por otros miembros de su especie.",
+            notes = "Gorgon'och es un ogro que se oculta en las cavernas de Roca Machacamiedo. Los pasadizos y cámaras del interior están ocupados por otros ogros de su especie. Quien se adentra por esos túneles puede encontrarlo defendiendo los espacios que comparte con los suyos.",
             locations = {
                 {76.8,43.8},{77.4,42.6},{77.6,42.0},{77.8,43.4},{77.8,45.8},
                 {78.0,41.4},{78.0,43.6},{78.2,45.2},{78.8,44.2},{79.0,44.8},
@@ -102,7 +102,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco",
             tameable = false,
-            notes = "Un veterano guerrero del clan Roca Negra que patrulla las inmediaciones de su fortaleza. Su brutal fuerza y temperamento agresivo representan un peligro para quienes se acercan al asentamiento.",
+            notes = "Gruklash es un veterano guerrero del clan Roca Negra que patrulla los alrededores de su fortaleza. Su ronda lo lleva por los caminos que conducen al asentamiento. Si alguien se acerca demasiado, el orco defiende a los suyos con la fuerza bruta de sus ataques.",
             locations = {
                 {14.6,32.6},{15.2,32.4},{15.2,34.0},{15.4,28.6},{15.4,30.4},
                 {15.4,30.6},{15.4,39.2},{16.2,30.0},{16.8,30.8},{17.2,29.8},
@@ -130,7 +130,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un enorme ogro que habita las cavernas de Roca Machacamiedo. Suele encontrarse cerca de las pozas interiores y los senderos elevados donde vigila agresivamente su territorio.",
+            notes = "Hahk'Zor es un ogro enorme que habita en las cavernas de Roca Machacamiedo. Suele encontrarse cerca de las pozas interiores y de los pasos elevados que recorren la gruta. Desde esos lugares vigila su territorio y sale al encuentro de quienes se aventuran por los senderos.",
             locations = {
                 {78.4,44.0},{78.6,43.8},{78.6,44.6},{79.0,42.8},{79.2,41.4},
                 {79.2,42.2},{79.6,43.4},{79.8,43.6},{80.0,47.4},{80.4,45.0},
@@ -149,7 +149,7 @@ WT.RegisterZone({
             creatureType = "Dragonante",
             creatureSubtype = "Dragón negro",
             tameable = false,
-            notes = "Un imponente dragón negro que sobrevuela los desfiladeros y terrenos volcánicos cercanos a Montañas Crestagrana. Su gran velocidad y poderosos ataques lo convierten en una amenaza para los exploradores.",
+            notes = "Hematos es un dragón negro que sobrevuela los desfiladeros volcánicos de las Estepas Ardientes, cerca de las Montañas Crestagrana. Cruza con rapidez los cielos sobre los caminos y riscos. Si alguien se le enfrenta, el dragón puede acortar pronto la distancia y atacar.",
             locations = {
                 {14.6,56.2},{15.2,34.0},{15.4,36.8},{15.4,37.8},{15.4,39.6},
                 {15.6,36.2},{15.6,40.8},{16.2,51.0},{16.2,57.0},{16.4,42.2},
@@ -196,7 +196,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un feroz huargo de pelaje oscuro que acecha entre las colinas rocosas orientales. Sus poderosas mandíbulas y su comportamiento territorial lo convierten en un depredador temible.",
+            notes = "Morifauces es un huargo de pelaje oscuro que acecha entre las colinas rocosas del este de las Estepas Ardientes. Defiende el terreno que recorre y aguarda a quienes pasan cerca de sus dominios. Sus mandíbulas son el mayor peligro cuando sale de entre las rocas.",
             locations = {
                 {73.8,30.4},{74.0,33.2},{74.2,31.8},{74.2,33.6},{74.8,31.4},
                 {74.8,32.2},{75.0,33.6},{75.4,32.8},{76.0,31.2},{76.0,32.4},
@@ -221,7 +221,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Enano Hierro Negro",
             tameable = false,
-            notes = "Un astuto enano Hierro Negro que vigila las ruinas próximas a la Tabla de los Siete. Utiliza redes y minas explosivas para sorprender a quienes invaden sus dominios.",
+            notes = "Thauris Balgarr es un enano Hierro Negro que vigila las ruinas próximas a la Tabla de los Siete. Entre los restos de piedra puede sorprender a quienes se internan en su territorio. Usa redes para sujetar a sus adversarios y recurre a minas explosivas cuando estos se acercan.",
             locations = {
                 {50.2,41.0},{52.6,35.2},{52.8,36.2},{52.8,40.4},{53.0,39.4},
                 {53.2,40.6},{53.4,34.2},{54.0,35.8},{54.0,37.4},{54.0,40.4},
@@ -251,7 +251,7 @@ WT.RegisterZone({
             creatureType = "Gigante",
             creatureSubtype = "Gigante de fuego",
             tameable = false,
-            notes = "Un colosal gigante de roca incandescente que recorre los desfiladeros volcánicos próximos a Montañas Crestagrana. Sus pasos estremecen el terreno y sus ataques de fuego amenazan a los viajeros.",
+            notes = "Volchan es un gigante de roca incandescente que recorre los desfiladeros volcánicos de las Estepas Ardientes, cerca de las Montañas Crestagrana. Sus pasos sacuden el terreno y anuncian su llegada entre los riscos. Quienes permanecen a su alcance se exponen al fuego con el que ataca.",
             locations = {
                 {44.0,49.6},{51.4,48.0},{54.2,50.2},{56.8,66.6},{57.0,51.6},
                 {57.2,45.6},{58.6,58.0},{59.8,55.2},{60.2,51.4},{60.8,30.2},

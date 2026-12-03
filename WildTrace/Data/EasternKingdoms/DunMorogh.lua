@@ -19,7 +19,7 @@ WT.RegisterZone({
             creatureSubtype = "Oso",
             tameable = true,
             petFamily = "Oso",
-            notes = "Un imponente oso polar de pelaje blanco que recorre las Colinas Tundra al oeste de la Cantera de Gol'Bolar. Su singular apariencia lo distingue de los osos grises de los alrededores.",
+            notes = "Bjarn es un oso polar de pelaje blanco que recorre las Colinas Tundra, al oeste de la Cantera de Gol'Bolar. En esos parajes comparte territorio con osos grises. El contraste de su pelaje es la pista más clara para reconocerlo cuando aparece entre las colinas de Dun Morogh.",
             locations = {
                 {50.8,59.4},{52.4,58.4},{52.4,58.6},{53.0,57.2},{53.2,58.4},
                 {53.4,58.6},{53.6,58.6},{54.0,56.4},{54.2,57.2},{54.2,57.8},
@@ -46,7 +46,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Yeti",
             tameable = false,
-            notes = "Un poderoso yeti que habita las cámaras interiores del Cubil Pardo al oeste de Kharanos. Se mueve entre las galerías de la cueva y ataca a quienes invaden su refugio.",
+            notes = "Edan el Aullador es un yeti que habita en las cámaras interiores del Cubil Pardo, al oeste de Kharanos. Se desplaza por las galerías de la cueva, lejos de la entrada. Los viajeros que se aventuran hasta su refugio pueden encontrarlo en movimiento y despertar su furia territorial.",
             locations = {
                 {38.4,48.2},{38.8,48.6},{39.0,47.6},{39.2,46.2},{39.4,47.4},
                 {39.6,46.0},{39.6,48.2},{40.4,46.8},{40.8,45.4},{40.8,47.0},
@@ -65,7 +65,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnomo leproso",
             tameable = false,
-            notes = "Un gnomo leproso de aspecto inquietante que merodea entre las plataformas y chozas próximas a la entrada de Gnomeregan. Utiliza hechizos de fuego para repeler a quienes se acercan.",
+            notes = "Gibblewilt es un gnomo leproso que ronda las plataformas y chozas próximas a la entrada de Gnomeregan. Se desplaza por las construcciones que rodean el acceso, en Dun Morogh. Cuando alguien se acerca, el gnomo recurre a hechizos de fuego para mantener a distancia a quienes invaden ese paraje.",
             locations = {
                 {24.0,43.4},{24.2,43.6},{24.4,44.6},{24.6,45.6},{25.0,42.8},
                 {25.0,44.6},{25.2,44.4},{25.6,45.8},{25.8,44.4},{26.2,45.2},
@@ -83,7 +83,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol de hielo",
             tameable = false,
-            notes = "Un veterano trol Peloescarcha que recorre las cavernas del Poblado Peloescarcha. Rodeado de otros troles protege sus dominios mediante ataques y hechizos de sanación.",
+            notes = "Arctikus es el gran patriarca de los troles Peloescarcha. Recorre las cavernas de su poblado, donde se lo puede encontrar rodeado por otros miembros de la tribu. Cuando el refugio se ve amenazado, el veterano trol se defiende y usa magia para sanar heridas durante el encuentro.",
             locations = {
                 {21.0,51.0},{21.0,52.0},{21.2,52.6},{21.2,53.6},{21.4,50.4},
                 {21.4,54.6},{21.6,53.2},{22.0,50.2},{22.0,51.0},{22.0,52.4},
@@ -104,7 +104,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un lobo blanco que patrulla las orillas del Lago Glacial acompañado habitualmente por dos lobos más. Su agresividad y su inusual apariencia lo distinguen de las manadas cercanas.",
+            notes = "Gris es un lobo blanco que patrulla las orillas del Lago Glacial, por lo común acompañado por otros dos lobos. El color de su pelaje permite reconocerlo dentro del grupo. Quienes siguen la ribera pueden ver a la pequeña manada mientras recorre los bordes del lago.",
             locations = {
                 {30.6,44.2},{30.8,44.6},{31.2,43.4},{31.4,41.2},{31.8,38.0},
                 {31.8,42.6},{32.0,41.4},{32.2,35.2},{32.2,39.0},{32.2,40.2},
@@ -128,7 +128,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trogg",
             tameable = false,
-            notes = "Un robusto trogg que merodea por las galerías más profundas de la Cantera de Gol'Bolar. Oculto entre túneles y cámaras subterráneas defiende con violencia su territorio de los intrusos.",
+            notes = "Martidorsal es un trogg robusto que merodea por las galerías profundas de la Cantera de Gol'Bolar. Se mueve entre túneles y cámaras subterráneas y permanece oculto lejos de la superficie. Si alguien llega hasta el tramo que considera su territorio, el trogg lo defiende con violencia.",
             locations = {
                 {71.4,51.4},{71.4,51.6},{71.6,50.2},{71.6,51.4},{71.6,52.2},
                 {72.2,52.8},{72.2,53.6},{72.6,51.4},{72.8,53.4},{72.8,53.8},

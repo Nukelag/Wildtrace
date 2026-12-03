@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Draenei perdido",
             tameable = false,
-            notes = "Un misterioso draenei perdido que practica magia elemental entre las formaciones rocosas del desierto. Busca respuestas sobre su pasado mientras defiende su territorio mediante poderosos relámpagos.",
+            notes = "Akubar el Vidente es un draenei de los Perdidos que practica la magia elemental en las Tierras Devastadas. Se lo encuentra entre las formaciones rocosas del desierto, apartado de los caminos abiertos. Cuando alguien se interna en su territorio, el vidente recurre a relámpagos para defenderlo.",
             locations = {
                 {44.6,46.0},{45.0,48.4},{45.2,49.0},{45.6,46.2},{45.8,46.6},
                 {46.2,48.4},{46.2,50.0},{46.4,49.0},{46.6,49.2},{46.6,49.6},
@@ -42,7 +42,7 @@ WT.RegisterZone({
             creatureSubtype = "Escorpión",
             tameable = true,
             petFamily = "Escórpido",
-            notes = "Un enorme escórpido de resistente coraza que recorre las tierras áridas cercanas a los desfiladeros septentrionales. Sus poderosas pinzas y ataques venenosos amenazan a cualquier viajero desprevenido.",
+            notes = "Clack el Atracador es un escórpido enorme que recorre las tierras áridas próximas a los desfiladeros del norte. Su coraza resistente y sus pinzas destacan en el paisaje de las Tierras Devastadas. Si alguien entra en su territorio, la criatura puede defenderse con las pinzas y el veneno.",
             locations = {
                 {45.2,43.2},{45.4,38.4},{45.4,38.8},{45.4,40.2},{45.4,41.4},
                 {45.4,42.0},{45.6,39.0},{45.6,42.0},{46.0,42.6},{46.2,40.6},
@@ -76,7 +76,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Orco",
             tameable = false,
-            notes = "Un peligroso guerrero de aspecto amenazador que patrulla los caminos próximos al Altar de las Tormentas. Su agresividad y sus contundentes ataques representan un desafío para los exploradores.",
+            notes = "Desdeñamiedos es un guerrero que patrulla los caminos próximos al Altar de las Tormentas. Recorre los accesos del altar en las Tierras Devastadas y arremete contra quienes se acercan. Sus ataques contundentes hacen especialmente difícil atravesar ese tramo después de llamar su atención.",
             locations = {
                 {38.2,33.4},{38.2,33.6},{39.0,32.8},{39.2,37.4},{39.4,34.2},
                 {39.4,35.4},{39.4,35.6},{39.6,35.4},{39.6,36.0},{40.0,30.4},
@@ -103,7 +103,7 @@ WT.RegisterZone({
             creatureSubtype = "Hiena",
             tameable = true,
             petFamily = "Hiena",
-            notes = "Una feroz hiena de pelaje violáceo que acecha entre las colinas y terrenos áridos. Su velocidad y comportamiento territorial la convierten en una peligrosa depredadora.",
+            notes = "Devastatia es una hiena de pelaje violáceo que caza entre las colinas y terrenos áridos de las Tierras Devastadas. Su color se distingue cuando sale a terreno abierto. Si un viajero entra en su territorio, la velocidad de la hiena le permite acortar la distancia y atacar.",
             locations = {
                 {46.4,36.4},{46.6,37.8},{46.8,34.6},{47.2,34.4},{47.4,36.4},
                 {47.4,36.8},{47.8,36.8},{48.0,33.6},{48.0,35.6},{48.0,38.0},
@@ -127,7 +127,7 @@ WT.RegisterZone({
             creatureSubtype = "Carroñero",
             tameable = true,
             petFamily = "Carroñero",
-            notes = "Un enorme buitre de plumaje dorado que sobrevuela las llanuras desérticas buscando alimento. Su singular apariencia destaca entre las aves carroñeras que habitan los riscos y terrenos calcinados.",
+            notes = "Escupetripas es un buitre de plumaje dorado que sobrevuela las llanuras de las Tierras Devastadas en busca de alimento. Pasa sobre riscos y terrenos calcinados junto a otras aves carroñeras. El color de sus plumas lo distingue cuando su silueta se perfila sobre el desierto.",
             locations = {
                 {54.8,34.6},{54.8,48.0},{57.0,40.0},{57.2,33.0},{57.4,45.4},
                 {57.6,35.4},{57.8,32.8},{57.8,45.2},{58.0,46.0},{58.2,41.0},
@@ -153,7 +153,7 @@ WT.RegisterZone({
             creatureSubtype = "Jabalí",
             tameable = true,
             petFamily = "Jabalí",
-            notes = "Un robusto jabalí de pelaje oscuro y enormes colmillos que recorre las tierras próximas a la Fortaleza de Nethergarde. Sus violentas embestidas dificultan cualquier intento de capturarlo.",
+            notes = "Gruñón es un jabalí oscuro de grandes colmillos que recorre los terrenos cercanos a la Fortaleza de Nethergarde. Su figura robusta destaca cuando aparece por los caminos de la fortaleza. Si alguien trata de detenerlo, el jabalí puede responder con una embestida.",
             locations = {
                 {52.6,32.4},{53.6,27.6},{54.8,29.0},{55.0,28.2},{55.2,27.0},
                 {55.2,30.2},{55.2,31.0},{55.2,31.6},{55.8,29.2},{56.2,29.6},
@@ -174,7 +174,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un enorme ogro de la tribu Fauzatroz que vigila los alrededores de sus fortificaciones. Su fuerza descomunal y sus brutales ataques representan una amenaza para los intrusos.",
+            notes = "Magronos el Implacable es un ogro enorme de la tribu Fauzatroz. Vigila los alrededores de las fortificaciones de los suyos, en las Tierras Devastadas. Su fuerza se hace evidente cuando arremete contra los intrusos y los enfrenta con golpes capaces de apartarlos de las defensas.",
             locations = {
                 {44.4,39.8},{44.4,44.0},{44.6,43.8},{44.8,42.4},{45.2,45.0},
                 {45.4,39.4},{45.4,42.8},{45.4,46.2},{45.6,49.4},{46.0,42.8},
@@ -197,7 +197,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un ogro hechicero de piel pálida que habita una torre cercana a los asentamientos Fauzatroz. Empuña un bastón y utiliza magia oscura para defender su refugio.",
+            notes = "Mojo el Retorcido es un hechicero ogro de piel pálida que habita en una torre próxima a los asentamientos Fauzatroz. Su bastón permite reconocerlo entre los ogros de la zona. Cuando alguien se acerca a la torre, Mojo se defiende con magia oscura.",
             locations = {
                 {41.4,11.8},{41.4,12.6},{41.6,11.8},{41.8,14.6},{42.0,11.4},
                 {42.2,13.8},{42.8,11.2},{43.0,13.4},{43.0,14.0},{43.4,14.6},
@@ -215,7 +215,7 @@ WT.RegisterZone({
             creatureType = "Bestia",
             creatureSubtype = "Basilisco",
             tameable = false,
-            notes = "Un temible basilisco que acecha entre las colinas y caminos del norte. Su mirada intimidante y sus ataques malditos representan un peligro para quienes se acercan.",
+            notes = "Ojo de la Muerte es un basilisco que acecha en los caminos y colinas del norte de las Tierras Devastadas. Permanece entre los terrenos por los que pasan los viajeros. Cuando se enfrenta a uno de ellos, lo intimida con la mirada y recurre a ataques malditos.",
             locations = {
                 {43.2,26.4},{43.2,28.6},{43.4,25.0},{43.8,25.2},{44.0,25.6},
                 {44.4,24.0},{44.4,27.2},{44.4,27.6},{44.6,26.0},{44.8,24.2},

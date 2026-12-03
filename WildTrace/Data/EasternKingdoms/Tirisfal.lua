@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Banshee",
             tameable = false,
-            notes = "Un alma en pena que deambula entre los campos abandonados y antiguos cementerios. Su figura espectral y sus lamentos inquietantes acompañan a quienes recorren los senderos envueltos en niebla.",
+            notes = "Un alma perdida vaga por los campos abandonados y los cementerios antiguos de Claros de Tirisfal. A veces se oye su lamento entre la niebla antes de distinguir su figura espectral. Su presencia convierte los caminos solitarios que unen aquellos lugares en parte del recorrido de un alma en pena.",
             locations = {
                 {44.4,37.4},{44.4,37.6},{44.6,37.6},{44.8,37.2},{45.0,40.4},
                 {45.8,43.0},{46.0,36.8},{46.4,40.4},{47.0,39.4},{47.0,40.0},
@@ -38,7 +38,7 @@ WT.RegisterZone({
             creatureType = "Demonio",
             creatureSubtype = "Can demoníaco",
             tameable = false,
-            notes = "Un feroz can demoníaco de aspecto oscuro y tonalidades rojizas que acecha entre los campos y senderos cercanos a la Hacienda de Garren. Sus afilados colmillos amenazan a cualquier intruso.",
+            notes = "Bayne, un can demoníaco de pelaje oscuro con tonos rojizos, acecha cerca de la Hacienda de Garren. Se mueve entre los cultivos y los caminos que rodean la propiedad. El viajero que entra en su territorio puede ver de cerca los colmillos con los que se defiende.",
             locations = {
                 {38.0,44.6},{39.2,41.2},{39.4,42.0},{39.4,42.6},{39.4,44.0},
                 {40.0,40.4},{40.0,41.4},{40.2,43.0},{40.2,49.4},{40.2,53.4},
@@ -70,7 +70,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un múrloc de naturaleza agresiva que habita las aguas poco profundas de la costa septentrional. Utiliza poderes mágicos para defender su territorio y atacar a quienes se acercan.",
+            notes = "Deeb es un múrloc que tiene por territorio las aguas bajas de la costa norte de Claros de Tirisfal. Quienes se aventuran demasiado cerca de la orilla se exponen a su agresividad. La criatura recurre a la magia para defender el tramo de costa en el que habita.",
             locations = {
                 {57.2,28.2},{57.4,29.2},{57.6,28.2},{57.6,29.0},{58.0,25.0},
                 {58.0,26.4},{58.2,26.6},{58.6,27.6},{58.6,28.6},{58.8,27.2},
@@ -90,7 +90,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Banshee",
             tameable = false,
-            notes = "Una aparición atormentada que vaga entre los campos y molinos abandonados de la familia Agamand. Sus lamentos y su presencia espectral perturban la tranquilidad de las antiguas tierras de cultivo.",
+            notes = "El Espíritu atormentado vaga por los campos y molinos abandonados de la familia Agamand. Se oye su lamento en los alrededores de las antiguas tierras de cultivo. Entre las construcciones desiertas, la aparición sigue recorriendo los lugares que una vez estuvieron llenos de actividad.",
             locations = {
                 {43.0,34.8},{43.4,31.2},{43.4,32.4},{43.4,32.6},{43.4,34.2},
                 {43.8,31.4},{43.8,32.0},{44.0,32.6},{44.0,34.6},{44.0,36.2},
@@ -115,7 +115,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un agricultor solitario que permanece en su antigua propiedad rodeado de cultivos de calabazas. Defiende agresivamente su granero y sus campos de quienes se aventuran por sus tierras.",
+            notes = "El granjero Solliden permanece en su antigua propiedad, entre el granero y los cultivos de calabazas. Vive apartado y sigue considerando suyos los campos que rodean la granja. Si algún viajero entra en sus tierras, se enfrenta a él para expulsarlo de los terrenos que protege.",
             locations = {
                 {34.2,50.2},{34.4,51.4},{34.4,52.2},{34.6,51.4},{34.6,52.2},
                 {34.8,52.6},{35.0,50.4},{35.6,52.0},{36.4,49.4},{36.4,50.0},
@@ -135,7 +135,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un múrloc de piel violácea que habita las playas de la costa septentrional. Emplea poderes elementales para atacar a los intrusos y proteger las aguas cercanas a su territorio.",
+            notes = "Muad es un múrloc de piel violácea que habita en las playas de la costa norte de Claros de Tirisfal. Ronda la orilla y las aguas que la bordean. Cuando alguien se adentra en su territorio, recurre a los elementos para rechazarlo lejos de la playa.",
             locations = {
                 {33.4,42.8},{33.4,43.8},{33.6,43.0},{34.0,43.8},{34.2,41.6},
                 {34.2,44.6},{34.4,41.2},{34.6,41.0},{34.6,42.0},{34.8,44.2},
@@ -158,7 +158,7 @@ WT.RegisterZone({
             creatureSubtype = "Murciélago",
             tameable = true,
             petFamily = "Murciélago",
-            notes = "Un enorme murciélago de aspecto amenazador que sobrevuela los bosques sombríos y claros abandonados. Sus ataques pueden silenciar a sus enemigos mientras acecha entre los árboles y la vegetación marchita.",
+            notes = "Ressan el Agujas es un murciélago enorme que sobrevuela los bosques y claros abandonados de Claros de Tirisfal. Su figura va y viene sobre los árboles y la vegetación marchita. Al atacar puede silenciar a quienes se le enfrentan, un rasgo que distingue su emboscada.",
             locations = {
                 {42.0,68.2},{42.2,69.0},{42.4,67.2},{42.6,68.8},{43.0,66.4},
                 {43.0,67.8},{43.2,64.4},{43.4,67.0},{43.6,66.2},{43.6,67.0},
@@ -187,7 +187,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Fantasma",
             tameable = false,
-            notes = "Una aparición fantasmal que ronda los campos de una granja abandonada. Su presencia inquietante y sus hechizos arcanos convierten los alrededores en un lugar peligroso para los viajeros.",
+            notes = "La Sombra de Felicent es una aparición que ronda los campos de una granja abandonada. Su figura espectral puede verse cerca de los cultivos que la rodean, en Claros de Tirisfal. Quienes se acercan a la antigua propiedad quedan al alcance de los conjuros arcanos de Felicent.",
             locations = {
                 {71.4,61.6},{73.4,60.0},{74.2,60.4},{74.2,63.2},{74.4,59.4},
                 {74.4,60.8},{74.4,61.6},{74.6,63.8},{74.8,60.6},{75.0,59.4},
@@ -209,7 +209,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una enorme araña venenosa que acecha entre las telarañas y la vegetación de los bosques orientales. Su potente veneno representa una amenaza para quienes se acercan a su territorio.",
+            notes = "Sri'skulk es una araña enorme que permanece entre las telarañas y la vegetación de los bosques orientales de Claros de Tirisfal. Desde allí aguarda a que algo cruce su territorio. Cuando se precipita sobre quien se acerca, el veneno es su defensa más peligrosa.",
             locations = {
                 {79.6,47.0},{81.8,51.6},{82.2,54.2},{83.0,54.4},{83.0,55.8},
                 {83.4,53.2},{83.4,54.8},{83.6,54.6},{83.8,53.0},{83.8,54.4},

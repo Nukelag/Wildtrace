@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un feroz múrloc de aspecto amenazante que merodea por las charcas y asentamientos costeros del noroeste de la región. Se desplaza entre las aguas poco profundas y las playas habitadas por múrlocs, donde ataca a los intrusos utilizando salpicaduras de ácido.",
+            notes = "En la costa noroccidental de Tuercespina merodea Gluggl, un múrloc que se mueve entre charcas, playas y asentamientos de los suyos. Las aguas poco profundas le permiten entrar y salir de los campamentos. Si se cruza con un intruso, lo ataca lanzándole salpicaduras de ácido.",
             locations = {
                 {33.0,21.0},{33.4,22.4},{34.0,18.8},{34.0,24.6},{34.2,20.0},
                 {34.2,21.4},{34.4,22.4},{34.4,22.8},{34.4,23.6},{34.6,20.2},
@@ -37,7 +37,7 @@ WT.RegisterZone({
             creatureSubtype = "Gorila",
             tameable = true,
             petFamily = "Gorila",
-            notes = "Un corpulento gorila de pelaje marrón que destaca entre los grandes primates de la selva meridional. Deambula por los terrenos selváticos cercanos al Valle de la Niebla, donde comparte territorio con otros gorilas y utiliza su enorme fuerza para defenderse de cualquier amenaza.",
+            notes = "Kurmokk es un gorila corpulento de pelaje marrón que deambula por la selva cercana al Valle de la Niebla. Comparte esos parajes con otros gorilas de la región. Se distingue por su tamaño entre los primates del sur y se defiende con la fuerza de sus brazos.",
             locations = {
                 {31.2,69.0},{31.4,67.2},{31.4,67.6},{31.6,67.2},{31.8,68.2},
                 {32.4,66.2},{32.8,67.0},{33.0,67.6},{33.2,65.4},{33.2,65.6},
@@ -55,7 +55,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Naga",
             tameable = false,
-            notes = "Un orgulloso señor naga que custodia el manantial sagrado de Nek'Mani en una pequeña isla de la costa occidental. Vigila las aguas y los accesos al santuario protegido por los nagas, enfrentándose con su arma a quienes se aventuran demasiado cerca.",
+            notes = "Lord Sakrasis es un señor naga que custodia el manantial sagrado de Nek'Mani, en una pequeña isla al oeste de Tuercespina. Vigila las aguas y el acceso al santuario donde se reúnen los suyos. Si alguien se aproxima demasiado, sale a defender el manantial con su arma.",
             locations = {
                 {28.4,62.4},{28.6,62.2},
             },
@@ -70,7 +70,7 @@ WT.RegisterZone({
             creatureType = "Bestia",
             creatureSubtype = "Basilisco",
             tameable = false,
-            notes = "Un formidable basilisco de gruesas escamas que habita en las profundidades de la Mina de Cristal, al este de la región. Permanece oculto entre las galerías rocosas y las cámaras inundadas de la caverna, donde sorprende a los exploradores que buscan sus valiosos tesoros.",
+            notes = "Panzascama es un basilisco de escamas gruesas que se oculta en la Mina de Cristal, al este de Tuercespina. Habita en las galerías rocosas y las cámaras inundadas del interior. Los exploradores pueden toparse con él al pasar de los túneles secos a las salas cubiertas de agua.",
             locations = {
                 {42.4,46.0},{42.4,47.0},{42.6,49.6},{43.0,48.2},{43.2,49.2},
                 {43.4,45.8},{43.4,47.0},{43.6,46.2},{43.6,47.2},{43.6,49.2},
@@ -87,7 +87,7 @@ WT.RegisterZone({
             creatureType = "Bestia",
             creatureSubtype = "Pez",
             tameable = false,
-            notes = "Un agresivo pez frenesí de escamas violáceas que destaca por sus rápidos ataques submarinos. Recorre las aguas profundas que rodean Bahía del Botín y las costas meridionales, acechando a los nadadores y marineros que se aventuran lejos de tierra firme.",
+            notes = "Rippa es un pez frenesí de escamas violáceas que acecha en las aguas profundas del sur de Tuercespina. Recorre los alrededores de Bahía del Botín y la costa meridional. Quienes se alejan de tierra firme pueden verse sorprendidos por la velocidad con la que ataca bajo el agua.",
             locations = {
                 {22.4,61.0},{22.6,75.8},{22.8,63.2},{22.8,63.6},{22.8,64.6},
                 {23.0,61.2},{23.2,61.8},{23.4,59.0},{23.4,80.8},{23.8,68.2},
@@ -113,7 +113,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Ogro",
             tameable = false,
-            notes = "Un corpulento y violento ogro que patrulla los senderos próximos al campamento de Grom'gol. Merodea por los caminos y asentamientos ogros cercanos a las Ruinas de Mizjah, donde utiliza su fuerza bruta para enfrentarse a los viajeros de la Horda.",
+            notes = "Roloch es un ogro corpulento que patrulla los caminos próximos a Grom'gol. Sus rondas lo llevan también a los asentamientos ogros cercanos a las Ruinas de Mizjah. Puede encontrarse entre ambos parajes, donde se enfrenta a los viajeros que atraviesan el territorio con la fuerza de sus golpes.",
             locations = {
                 {33.2,28.6},{35.2,27.8},{35.8,17.6},{35.8,27.6},{36.0,25.4},
                 {36.2,30.6},{36.4,27.4},{36.4,30.4},{36.4,32.4},{36.8,27.2},
@@ -132,7 +132,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Trol",
             tameable = false,
-            notes = "Una poderosa sacerdotisa de los trols Sangrapellejo que protege los accesos a la antigua ciudad de Zul'Gurub. Permanece en las ruinas y torres exteriores del complejo, donde emplea temibles maleficios y poderosos hechizos de sanación para resistir los ataques de sus enemigos.",
+            notes = "Hai'watna es la suma sacerdotisa de los troles Sangrapellejo y guarda los accesos a Zul'Gurub. Permanece en las ruinas y torres exteriores de la antigua ciudad. Allí se defiende con maleficios y se vale de sus conjuros de sanación para mantenerse en pie durante un enfrentamiento.",
             locations = {
                 {50.0,17.4},{50.8,16.4},{50.8,18.2},{51.0,18.6},{51.4,16.6},
                 {51.6,18.4},{51.6,18.6},{51.8,16.6},{52.6,16.8},{53.0,18.2},
@@ -149,7 +149,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Goblin",
             tameable = false,
-            notes = "Un peculiar agrimensor goblin de Ventura y Cía. que recorre la selva examinando el terreno para sus operaciones comerciales. Deambula por los senderos y colinas occidentales, cerca de las zonas habitadas por panteras, utilizando sus herramientas de reconocimiento mientras explora la región.",
+            notes = "Verifonix es un agrimensor goblin de Ventura y Cía. Recorre los senderos y colinas occidentales de Tuercespina para examinar el terreno que interesa a la compañía. Se mueve con sus herramientas de reconocimiento por las tierras de las panteras, entre los lugares que inspecciona para las operaciones comerciales.",
             locations = {
                 {34.6,54.4},{35.2,55.6},{35.2,57.8},{35.4,55.2},{35.4,57.0},
                 {35.6,55.6},{35.6,58.4},{35.6,58.6},{35.8,57.2},{36.4,54.0},

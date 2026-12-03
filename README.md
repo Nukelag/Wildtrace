@@ -1,81 +1,59 @@
 # WildTrace
 
-**Sigue el rastro. Descubre lo extraordinario.**
+WildTrace es un addon para **World of Warcraft: Wrath of the Lich King 3.3.5a**. Integra un catálogo de criaturas raras de mundo abierto, un registro de caza por personaje, marcadores en el mapa del mundo y un visor de modelos 3D. El cliente ejecuta el addon en Lua mediante la interfaz `30300`. El manifiesto define el orden de carga y es la fuente del número de versión que muestra el addon. [WildTrace.toc](WildTrace/WildTrace.toc)
 
-*Seguimiento y registro de criaturas raras para World of Warcraft: Wrath of the Lich King 3.3.5a.*
+## Alcance y fuente del catálogo
 
-## ¿Qué es WildTrace?
+El catálogo incluye criaturas raras y élites raras de mundo abierto. La fuente de referencia para revisar sus datos y ubicaciones es Wowhead WotLK en español.
 
-Azeroth esconde criaturas que muchos aventureros pasan por alto: depredadores que acechan en bosques remotos, seres olvidados entre antiguas ruinas y enemigos singulares que convierten una expedición cualquiera en un encuentro memorable.
+| Continente | Criaturas únicas | Zonas |
+| --- | ---: | ---: |
+| Reinos del Este | 173 | 23 |
+| Kalimdor | 165 | 18 |
+| Terrallende | 21 | 7 |
+| Rasganorte | 27 | 8 |
+| **Total** | **386** | **56** |
 
-**WildTrace te invita a salir a buscarlos.**
+Las planillas de trabajo permiten revisar los datos por continente. El addon carga el catálogo distribuido en archivos Lua por zona. Cada archivo identifica la zona con una clave interna, su continente, el identificador de área del mapa y el nombre del mapa del cliente. Las zonas se incorporan a través de `WT.RegisterZone` y cada archivo nuevo se añade al manifiesto. [Datos por zona](WildTrace/Data)
 
-WildTrace es un addon que transforma la búsqueda de criaturas raras en una experiencia de **exploración, seguimiento y colección**. Reúne información sobre sus territorios, herramientas para localizarlas y un registro visual en el que puedes documentar tus cacerías.
+## Decisiones del catálogo
 
-Su propuesta va más allá de colocar marcadores en el mapa: cada criatura tiene una identidad que descubrir, un lugar en tu registro y, una vez marcada como cazada, la posibilidad de contemplar su modelo tridimensional como **trofeo de la aventura**.
+- **Identidad por ID.** Cada criatura usa la clave `NPC-<ID>`, basada en su ID de criatura. Si aparece en más de una zona, cada zona incluye su ficha y sus propios puntos. Todas sus fichas comparten ID, retrato y estado de caza. Narillasanz (`NPC-2447`) aparece en Alterac y Trabalomas. El Hilador de terror (`NPC-32475`) aparece en Zul’Drak y Las Cumbres Tormentosas.
+- **Coordenadas por zona.** El campo `locations` contiene pares X/Y en la escala del mapa de 0 a 100. Los puntos se interpretan en el mapa de su zona. Al pasar el cursor sobre un marcador se muestra la ubicación de ese punto y el total de posiciones registradas.
+- **Ficha y descripción.** La ficha guarda `name`, `englishName`, `level`, `kind`, `creatureType` y `creatureSubtype`. La domesticación se expresa con `tameable` y, cuando corresponde, `petFamily` y `exotic`. El campo `notes` contiene una entrada de bestiario que presenta a la criatura, su entorno y su comportamiento, con historia cuando existe respaldo. Las bestias con condiciones especiales de domesticación llevan un párrafo adicional con el requisito concreto.
+- **Localización.** El addon usa el nombre español de la criatura en clientes `esES` y `esMX`, y el alias inglés en los demás. Para continentes y zonas toma el nombre del cliente cuando está disponible y usa el nombre definido en el catálogo como respaldo. La búsqueda admite ambos nombres de criatura.
 
-**No se trata solo de encontrar una criatura rara. Se trata de recordar cómo la encontraste.**
+## Estructura del addon
 
-## ¿Qué puedes hacer con WildTrace?
+| Ruta | Responsabilidad |
+| --- | --- |
+| [`WildTrace.toc`](WildTrace/WildTrace.toc) | Compatibilidad, versión, variables guardadas y orden de carga. |
+| [`Core/`](WildTrace/Core) | Inicialización, registro de zonas, localización, persistencia, marcas de caza y comprobación de modelos en caché. |
+| [`Data/`](WildTrace/Data) | Definiciones de continentes y zonas, fichas de criaturas, coordenadas e índice de retratos. |
+| [`UI/`](WildTrace/UI) | Registro, fichas, búsqueda, filtros, mapa, minimapa, tooltips y visor 3D. |
+| [`Textures/`](WildTrace/Textures) | Recursos gráficos del registro, el mapa, el visor 3D y los retratos. |
 
-### Seguir y descubrir criaturas raras
+## Retratos y modelos 3D
 
-Consulta las criaturas incluidas en el registro, explora las zonas donde habitan y utiliza la información disponible para planificar tus expediciones. Puedes recorrer el catálogo por región y zona y seleccionar una criatura para conocerla mejor.
+Los retratos se guardan como **TGA de 256 × 256, RGBA de 32 bits y sin compresión**. Se nombran `NPC-<ID>.tga` y se organizan en `Textures/Portraits/<Continente>/<Zona>/`. Por ejemplo, Antilos usa `Textures/Portraits/Kalimdor/Azshara/NPC-6648.tga`. El índice asocia cada ID a la carpeta física de su retrato, de modo que la lista y la ficha puedan cargar la misma imagen. Al incorporar o mover un retrato, actualiza su ubicación en el índice. [Índice de retratos](WildTrace/Data/Portraits.lua)
 
-### Explorar el mapa de Azeroth
+El visor usa un `PlayerModel` del cliente. El modelo se muestra cuando la criatura está marcada como cazada y su apariencia está disponible en la caché de WoW. WildTrace comprueba esa disponibilidad al entrar al mundo y durante la exploración. [Visor 3D](WildTrace/UI/ModelPreview.lua) · [Comprobación de modelos](WildTrace/Core/ModelScanner.lua)
 
-El mapa del mundo incorpora marcadores de criaturas para ayudarte a identificar lugares de interés. Desde él puedes consultar información, utilizar filtros para decidir qué marcadores visualizar y gestionar las marcas de caza de las criaturas.
+El cliente de WoW 3.3.5a se encarga de renderizar los modelos y sus texturas. Algunos modelos 3D pueden verse en blanco debido a una limitación de visualización del cliente.
 
-Los marcadores son una ayuda para explorar; **no garantizan que una criatura esté presente en ese momento**.
+## Mapa y persistencia
 
-### Crear tu propio registro de caza
+- El mapa muestra las ubicaciones registradas de la zona abierta. Sus filtros controlan la visibilidad de los iconos, las criaturas pendientes y las cazadas. Los marcadores sirven para orientar la búsqueda según el catálogo. [Mapa](WildTrace/UI/Map.lua)
+- Marcar o quitar una caza es una acción manual. `WildTraceCharacterDB` guarda las marcas por personaje y por ID. `WildTraceDB` guarda las opciones de visualización del mapa a nivel de cuenta. [Variables guardadas](WildTrace/Core/SavedVariables.lua) · [Registro de caza](WildTrace/Core/Tracker.lua)
 
-Lleva la cuenta de las criaturas que has cazado y distingue tus trofeos de aquellas que aún tienes pendientes. El registro de caza es **manual**: tú decides cuándo marcar una criatura como cazada.
+## Instalación y revisión local
 
-Cada encuentro puede convertirse así en una nueva pieza de tu colección personal.
+1. Copia la carpeta `WildTrace/` a `Interface/AddOns/` de un cliente WoW 3.3.5a. La ruta final debe ser `Interface/AddOns/WildTrace/WildTrace.toc`. Respeta las mayúsculas y minúsculas de los nombres.
+2. Habilita WildTrace en la lista de addons y abre el registro con `/wt` o con el botón del minimapa. Usa `/wt zona` para consultar la zona detectada por el registro.
+3. Al revisar cambios, comprueba en juego la carga del registro, las zonas de los cuatro continentes, los retratos en lista y ficha, los marcadores de cada mapa y la persistencia de las marcas tras recargar la interfaz.
 
-### Descubrir trofeos tridimensionales
+El historial de versiones y los cambios pendientes de publicación se registran en el [changelog](CHANGELOG.md).
 
-Las criaturas que aún no has marcado como cazadas mantienen su **modelo 3D bloqueado**. Cuando registras su caza, puedes acceder a su representación tridimensional como trofeo y contemplarla desde distintos ángulos.
+## Créditos y licencias
 
-La visualización depende de que el cliente de WoW disponga de los datos necesarios del modelo; en algunos casos, un trofeo puede aparecer como no disponible.
-
-### Disfrutar de un registro ilustrado
-
-WildTrace acompaña sus fichas con retratos de fantasía pensados para dar personalidad a las criaturas y hacer que el catálogo sea algo más que una lista de nombres. Las ilustraciones se desarrollan individualmente para representar la identidad visual de cada criatura.
-
-## Una experiencia centrada en la exploración
-
-WildTrace combina en un mismo lugar **mapa, información, seguimiento, ilustraciones y colección de trofeos**. Su enfoque está pensado para quienes disfrutan desviándose del camino principal, recorriendo zonas conocidas con otros ojos y descubriendo criaturas que quizá nunca habían visto.
-
-No pretende sustituir la aventura por una lista de tareas: quiere acompañarla.
-
-## Compatibilidad y alcance
-
-- **Juego:** World of Warcraft: Wrath of the Lich King **3.3.5a**.
-- **Interfaz del cliente:** `30300`.
-- **Versión actual:** `0.14.2` (estable; probada en Windows y Linux).
-- **Cobertura principal:** criaturas raras del mundo abierto de **Reinos del Este**. Incluye también **Mil Agujas (Kalimdor)** como zona piloto.
-- **No está diseñado para:** Retail, Cataclysm ni otras versiones del cliente.
-
-WildTrace continúa en desarrollo. El catálogo, los retratos y las funciones podrán ampliarse en futuras versiones.
-
-## Instalación
-
-1. Copia la carpeta `WildTrace` dentro de `World of Warcraft/Interface/AddOns/`.
-2. Comprueba que el archivo principal quede en `Interface/AddOns/WildTrace/WildTrace.toc`. Respeta las mayúsculas y minúsculas, especialmente en Linux.
-3. Inicia WoW, habilita WildTrace en la lista de addons y escribe **`/wt`** para abrir el registro.
-
-## Versiones y novedades
-
-La versión **0.14.2** superó las pruebas funcionales en Windows y Linux, incluida la conservación de las marcas de caza tras reiniciar el juego.
-
-Las novedades y correcciones se documentan en [CHANGELOG.md](CHANGELOG.md). La procedencia de las ilustraciones y recursos gráficos se explica en [CREDITS.md](CREDITS.md).
-
-## Licencias y reutilización
-
-El código propio del addon se distribuye bajo [0BSD](LICENSE) y los aportes gráficos originales del proyecto se comparten bajo [CC0 1.0](LICENSE-ASSETS.md), dentro de los derechos que podemos conceder. Estas licencias **no se aplican** a recursos, personajes ni diseños de Blizzard ni a otros elementos de terceros. Consulta [CREDITS.md](CREDITS.md) para conocer la procedencia de los recursos.
-
----
-
-**WildTrace — Sigue el rastro. Descubre lo extraordinario.**
+El código original se distribuye bajo **0BSD**. Los aportes gráficos originales se comparten bajo **CC0 1.0** en el alcance de los derechos que el proyecto puede conceder. Los personajes, nombres, diseños y recursos de Warcraft pertenecen a sus titulares. La procedencia de los retratos y de las texturas de terceros se documenta en los créditos. [Licencia del código](LICENSE) · [Licencia de recursos gráficos](LICENSE-ASSETS.md) · [Créditos](CREDITS.md)

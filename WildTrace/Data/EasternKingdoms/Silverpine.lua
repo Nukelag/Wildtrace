@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un misterioso hechicero de Dalaran especializado en magia arcana. Vigila los edificios de Molino Ámbar y utiliza poderosos conjuros para defenderse de los intrusos.",
+            notes = "En Molino Ámbar, un hechicero de Dalaran vigila los edificios del asentamiento. El Escribachizo se ha especializado en la magia arcana y recurre a ella cuando alguien se acerca a las dependencias que protege. Su presencia vincula esas construcciones del Bosque de Argénteos con los magos de Dalaran.",
             locations = {
                 {60.4,64.2},{60.6,64.4},{62.0,64.8},{62.2,64.0},{62.8,62.2},
                 {63.0,63.6},{63.0,65.6},{63.4,63.4},{63.4,65.2},{63.6,65.4},
@@ -36,7 +36,7 @@ WT.RegisterZone({
             creatureSubtype = "Araña",
             tameable = true,
             petFamily = "Araña",
-            notes = "Una gigantesca araña oscura que habita las cavernas del norte. Sus poderosos ataques de sombras y su escudo mágico la convierten en una adversaria temible.",
+            notes = "Krethis Sombravolta habita en las cavernas del norte del Bosque de Argénteos. Es una araña enorme y oscura que se vale de algo más que sus patas para defender su refugio. Al pelear se cubre con un escudo mágico y ataca con el poder de las sombras.",
             locations = {
                 {33.0,15.4},{34.0,16.2},{34.2,9.4},{34.4,10.0},{34.6,10.4},
                 {34.6,10.8},{34.8,16.8},{35.0,14.4},{35.2,8.0},{35.4,9.0},
@@ -57,7 +57,7 @@ WT.RegisterZone({
             creatureSubtype = "Lobo",
             tameable = true,
             petFamily = "Lobo",
-            notes = "Un feroz huargo de pelaje blanco grisáceo que acecha entre los árboles y caminos del norte. Sus poderosas mandíbulas y su comportamiento territorial amenazan a los viajeros.",
+            notes = "Mandisangre es un huargo de pelaje blanco grisáceo que acecha en los bosques del norte de Argénteos. Recorre los árboles y caminos de esa parte de la región, atento a quienes entran en su territorio. Si alguien se acerca demasiado, el huargo responde con sus poderosas mandíbulas.",
             locations = {
                 {45.4,17.0},{45.8,24.2},{46.2,17.0},{46.2,18.0},{46.4,18.6},
                 {46.4,25.4},{46.4,26.0},{46.4,27.0},{46.6,27.2},{46.6,27.8},
@@ -81,7 +81,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Gnoll no-muerto",
             tameable = false,
-            notes = "Un feroz gnoll Putrepellejo que merodea por los pasillos y sótanos de la Fortaleza de Fenris. Su agresividad y fuerza lo convierten en un enemigo peligroso.",
+            notes = "Melegruños es un gnoll Putrepellejo que merodea por la Fortaleza de Fenris. Su ronda pasa por los pasillos y baja hasta los sótanos, donde el espacio ofrece poco margen a quien se tropieza con él. Defiende esos rincones arremetiendo con la fuerza que distingue a este gnoll.",
             locations = {
                 {65.0,23.2},{65.2,25.0},{65.4,24.0},{65.8,23.2},{65.8,23.8},
                 {66.2,25.0},{66.2,27.0},
@@ -97,7 +97,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Esqueleto",
             tameable = false,
-            notes = "Un guerrero esquelético que permanece oculto en las profundidades de una caverna cercana a Molino Ámbar. Utiliza magia de las sombras para debilitar y dominar a sus enemigos.",
+            notes = "El regente Corvozarpa es un guerrero esquelético que permanece en las galerías profundas de una caverna cercana a Molino Ámbar. En el interior de su refugio se vale de la magia de las sombras. Sus conjuros debilitan a los intrusos y le permiten someter a quienes se aventuran demasiado lejos.",
             locations = {
                 {57.2,70.8},{57.4,69.8},{57.6,69.8},{57.6,71.4},{57.8,71.6},
             },
@@ -112,7 +112,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Gnoll no-muerto",
             tameable = false,
-            notes = "Un corpulento gnoll no-muerto de la tribu Putrepellejo que merodea cerca de la Fortaleza de Fenris. Suele encontrarse acompañado por otros miembros de su manada.",
+            notes = "El Truhán es un gnoll no-muerto de la tribu Putrepellejo. Merodea por las inmediaciones de la Fortaleza de Fenris, donde suele andar acompañado por otros de su manada. Su cuerpo corpulento y su aspecto de no-muerto lo distinguen entre los gnolls que rondan la fortaleza.",
             locations = {
                 {63.4,22.2},{64.2,24.6},{64.4,23.4},{64.4,24.2},{64.6,24.2},
                 {64.8,22.2},{64.8,22.6},{64.8,24.6},{65.0,21.4},{65.2,20.4},
@@ -132,7 +132,7 @@ WT.RegisterZone({
             creatureSubtype = "Oso",
             tameable = true,
             petFamily = "Oso",
-            notes = "Un oso anciano de pelaje pardo y gran resistencia que recorre los senderos boscosos próximos a Molino Ámbar. Su temperamento agresivo representa una amenaza para los viajeros.",
+            notes = "El Viejo mentovilo es un oso anciano de pelaje pardo que recorre los senderos boscosos cercanos a Molino Ámbar. Aunque lleva muchos años recorriendo esas tierras, conserva su resistencia y pelea con ferocidad. Los caminos que pasan entre los árboles ofrecen la mejor pista para encontrarlo.",
             locations = {
                 {50.8,64.8},{51.0,62.4},{51.2,63.6},{51.4,63.4},{51.4,66.0},
                 {51.6,63.6},{51.6,64.6},{51.8,63.2},{52.0,62.4},{52.4,53.2},

@@ -18,7 +18,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humana",
             tameable = false,
-            notes = "Una misteriosa hechicera que permanece oculta en los túneles exteriores de las Minas de la Muerte. Utiliza magia para defenderse de quienes exploran las galerías.",
+            notes = "Marisa du'Paige es una hechicera que se oculta en los túneles exteriores de las Minas de la Muerte. Para encontrarla hay que recorrer las galerías que dan acceso a las minas. Allí se vale de su magia para defender el escondite de quienes se adentran en los túneles.",
             locations = {
                 {39.8,78.2},
             },
@@ -33,7 +33,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Humano",
             tameable = false,
-            notes = "Un aristócrata sometido a control mental que deambula por los túneles de acceso a las Minas de la Muerte. Utiliza hechizos de transformación contra los intrusos.",
+            notes = "Un noble sometido a control mental deambula por los túneles de acceso a las Minas de la Muerte. El aristócrata vaga muy lejos de los salones propios de su posición. Si alguien se cruza con él en las galerías, recurre a conjuros que transforman a sus intrusos.",
             locations = {
                 {42.8,79.0},
             },
@@ -48,7 +48,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un feroz múrloc que recorre extensos tramos de la Costa Larga. Patrulla entre los campamentos costeros y ataca a los viajeros que se acercan a su territorio.",
+            notes = "Brack recorre largas extensiones de la Costa Larga, donde los múrlocs han levantado sus campamentos. Este múrloc sigue la costa de un asentamiento a otro. Los viajeros que se acercan a las chozas o siguen el borde del agua pueden encontrarlo defendiendo su territorio.",
             locations = {
                 {25.4,64.6},{25.6,64.4},{26.0,53.0},{26.0,56.0},{26.0,58.8},
                 {26.0,61.0},{26.0,63.0},{26.2,61.8},{26.4,47.4},{26.4,48.0},
@@ -113,7 +113,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Múrloc",
             tameable = false,
-            notes = "Un escurridizo múrloc que patrulla velozmente las playas de la Costa Larga. Su rapidez le permite sorprender a los aventureros que exploran los campamentos costeros.",
+            notes = "Eslarc es un múrloc escurridizo que patrulla las playas de la Costa Larga. Se mueve con rapidez entre los campamentos de su especie y las aguas que bordean la playa. Su velocidad le permite acercarse a quienes exploran el litoral antes de que lo adviertan.",
             locations = {
                 {25.6,63.0},{25.8,56.4},{26.2,59.0},{26.2,64.4},{26.2,65.6},
                 {26.4,47.0},{26.4,48.0},{26.4,48.6},{26.4,49.8},{26.4,52.4},
@@ -178,7 +178,7 @@ WT.RegisterZone({
             creatureType = "No-muerto",
             creatureSubtype = "Ghul",
             tameable = false,
-            notes = "Un siniestro ghul que aparece junto a otros no-muertos durante las horas nocturnas. Merodea entre pequeños cementerios abandonados y los caminos próximos a las antiguas granjas.",
+            notes = "Leprithus es un ghul que aparece de noche junto a otros no-muertos. Merodea por los pequeños cementerios de Páramos de Poniente y por los caminos que pasan cerca de las antiguas granjas. Al oscurecer, esos parajes ofrecen las mejores pistas para seguir al ghul.",
             locations = {
                 {39.4,26.2},{39.4,26.6},{39.6,35.6},{40.2,27.2},{40.4,29.4},
                 {40.8,32.6},{40.8,35.8},{41.2,27.6},{41.2,32.4},{41.4,29.0},
@@ -209,7 +209,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Kóbold",
             tameable = false,
-            notes = "Un experimentado kóbold que supervisa las excavaciones en las profundidades de la Mina de Jango. Vigila las galerías interiores y protege las herramientas y minerales de su clan.",
+            notes = "El Maestro excavador es un kóbold que supervisa los trabajos en lo profundo de la Mina de Jango. Su ronda pasa por las galerías interiores donde los suyos guardan herramientas y extraen minerales. Si un intruso llega hasta las excavaciones, el capataz se enfrenta a él para proteger el trabajo del clan.",
             locations = {
                 {44.6,19.6},{44.8,20.6},{45.2,18.6},{45.4,18.2},{45.8,18.2},
                 {46.2,18.8},{46.6,19.4},{46.6,19.6},
@@ -225,7 +225,7 @@ WT.RegisterZone({
             creatureType = "Mecánico",
             creatureSubtype = "Cosechador mecánico",
             tameable = false,
-            notes = "Una enorme máquina cosechadora que ha perdido el control y deambula entre los campos de cultivo. Sus pesadas cuchillas representan una amenaza para los trabajadores y viajeros.",
+            notes = "El Revientaenemigos 4000 fue construido para cosechar los campos de Páramos de Poniente. La máquina ha perdido el control y ahora deambula entre los cultivos. Las pesadas cuchillas con que realizaba su labor siguen en funcionamiento, y cualquier trabajador o viajero que se acerque queda expuesto a ellas.",
             locations = {
                 {33.8,52.0},{34.6,51.6},{35.2,50.4},{35.4,49.4},{36.2,50.0},
                 {36.2,50.6},{36.4,52.4},{36.6,53.6},{37.0,48.2},{37.0,49.2},
@@ -267,7 +267,7 @@ WT.RegisterZone({
             creatureType = "Humanoide",
             creatureSubtype = "Gnoll",
             tameable = false,
-            notes = "Un corpulento guerrero gnoll que dirige a sus compañeros desde un campamento cercano a la Mina de Jango. Armado con poderosas armas defiende agresivamente las posiciones de su tribu.",
+            notes = "El sargento Garravil dirige a sus gnolls desde un campamento cercano a la Mina de Jango. Es un guerrero corpulento y bien armado que vigila los alrededores del asentamiento. Quien se acerca por los caminos de la mina puede encontrarlo defendiendo las posiciones de su tribu.",
             locations = {
                 {32.2,38.8},{32.6,34.8},{33.4,29.6},{33.4,32.4},{33.6,33.8},
                 {34.0,32.6},{34.4,32.4},{34.4,36.4},{34.6,30.4},{34.8,31.0},
@@ -297,7 +297,7 @@ WT.RegisterZone({
             creatureSubtype = "Carroñero",
             tameable = true,
             petFamily = "Carroñero",
-            notes = "Una enorme ave carroñera de plumaje azulado que sobrevuela los campos y acantilados costeros. Su extensa ruta de patrulla y sus ataques repentinos dificultan su captura.",
+            notes = "Vultros es un ave carroñera enorme, de plumaje azulado, que sobrevuela Páramos de Poniente. Su ronda pasa sobre los campos y alcanza los acantilados de la costa. Puede cambiar la distancia en un instante cuando se lanza contra una presa desde los cielos que patrulla.",
             locations = {
                 {34.0,68.2},{35.0,67.0},{35.2,70.0},{35.4,67.8},{35.4,68.8},
                 {35.6,67.4},{35.6,67.8},{35.6,68.6},{36.2,71.0},{36.6,66.4},

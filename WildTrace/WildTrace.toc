@@ -1,13 +1,14 @@
 ## Interface: 30300
 ## Title: WildTrace
 ## Notes: Rare and elite creature hunting tracker for WoW 3.3.5a.
-## Version: 0.14.2
+## Version: 0.14.3
 ## SavedVariables: WildTraceDB
 ## SavedVariablesPerCharacter: WildTraceCharacterDB
 
 Core\Core.lua
 Core\Database.lua
 Core\SavedVariables.lua
+Data\Portraits.lua
 Data\EasternKingdoms\Alterac.lua
 Data\EasternKingdoms\Arathi.lua
 Data\EasternKingdoms\Badlands.lua
@@ -31,7 +32,39 @@ Data\EasternKingdoms\Tirisfal.lua
 Data\EasternKingdoms\WesternPlaguelands.lua
 Data\EasternKingdoms\Westfall.lua
 Data\EasternKingdoms\Wetlands.lua
+Data\Kalimdor\Azshara.lua
+Data\Kalimdor\Darkshore.lua
+Data\Kalimdor\UnGoroCrater.lua
+Data\Kalimdor\Winterspring.lua
+Data\Kalimdor\Desolace.lua
+Data\Kalimdor\Durotar.lua
+Data\Kalimdor\Feralas.lua
+Data\Kalimdor\Felwood.lua
+Data\Kalimdor\BloodmystIsle.lua
 Data\Kalimdor\ThousandNeedles.lua
+Data\Kalimdor\TheBarrens.lua
+Data\Kalimdor\DustwallowMarsh.lua
+Data\Kalimdor\Mulgore.lua
+Data\Kalimdor\StonetalonMountains.lua
+Data\Kalimdor\Silithus.lua
+Data\Kalimdor\Tanaris.lua
+Data\Kalimdor\Teldrassil.lua
+Data\Kalimdor\Ashenvale.lua
+Data\Outland\TerokkarForest.lua
+Data\Outland\Zangarmarsh.lua
+Data\Outland\BladesEdgeMountains.lua
+Data\Outland\Nagrand.lua
+Data\Outland\HellfirePeninsula.lua
+Data\Outland\Netherstorm.lua
+Data\Outland\ShadowmoonValley.lua
+Data\Northrend\Dragonblight.lua
+Data\Northrend\GrizzlyHills.lua
+Data\Northrend\Icecrown.lua
+Data\Northrend\SholazarBasin.lua
+Data\Northrend\HowlingFjord.lua
+Data\Northrend\TheStormPeaks.lua
+Data\Northrend\BoreanTundra.lua
+Data\Northrend\ZulDrak.lua
 Core\Localization.lua
 UI\Filters.lua
 UI\Tooltip.lua
